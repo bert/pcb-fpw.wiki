@@ -1,5 +1,7 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
+20100304: The data disk on my development workstation has gone "Absent WithOut Leave" (AWOL). No information other than a basic direcory structure visible and the information that 77 % disk space is in use, no visible files whatsoever. FWIW, I consider this a disk crash until I have retrieved all of my data into the visible domain. To be continued ....
+
 20100131: On-line again :) it turned out to be another pci slot having unreliable connections, moved the NIC to an adjacent slot, which is not that stable either (dropping packets every now and then). It looks like it works. Do not touch. YMMV.
 Oh, and BTW, I pushed 100+ pending commits.
 
