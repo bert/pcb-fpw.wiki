@@ -1,6 +1,6 @@
 2008-10-27: major changes on the GUI and I copied some structs from pcb.
 This way I think it will be easier to implement a preview window, maybe even copy the preview code from pcb and tweak it a bit.
-The dimensions image (spalsh screen of the Tux wizard) got plonked in favor of a separate dimensions window.
+The dimensions image (splash screen of the Tux wizard) got plonked in favor of a separate dimensions window.
 Weird thing is that I can't get the pre-cooked dimension images of of some packages loaded because for some odd reason the image is not found.
 Haybe this something todo with the path or the installation done in the makefiles.
 
