@@ -8,7 +8,7 @@ For now this is a project with an "under construction" status.
 
 pcb-fpw does compile and generates footprints for a number of packages (not all, see below for a list of supported footprints).
 
-The CLI is not heavily tested and debugged as of yet, maybe this can be done in the 0.0.6 version.
+The CLI is not heavily tested and debugged as of yet, maybe this can be done in the 0.0.7 version.
 
 In the future I hope to alter this into some sort of importer, so that the newly generated footprint can be inserted directly into the pcb lay-out.<br>
 
@@ -16,4 +16,4 @@ In the future I hope to alter this into some sort of importer, so that the newly
 
 BGA, CAPC, CAPM, CAPMP, CON_DIL, CON_DIP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
 
-There is additional information <a href="http://www.xs4all.nl/~ljh4timm/pcb-fpw.html">here</a>.
+There is additional information <a href="http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html">here</a>.
