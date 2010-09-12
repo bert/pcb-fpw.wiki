@@ -2,7 +2,7 @@
 
 20100120: I started with investigating how to setup and use a database in SQL containing fpw data.
 One candidate for interfacing is GNOME Data Access version 4.0, also known as libgda, which comes with a sql parser.
-For those who do not have lbgda instaaled we will have to do with a CSV file.
+For those who do not have lbgda installed we will have to do with a CSV file.
 
 20100114: Another outtage of my Internet connection.  Exchanged some cabling and up and running again.  Now I have only some time to find to exchange the broken NIC to reconnect my devel box.  In the mean time a lot of commits are waiting to be pushed upstream.
 
