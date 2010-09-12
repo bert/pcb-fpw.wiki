@@ -12,23 +12,10 @@ The CLI is not heavily tested and debugged as of yet, maybe this can be done in 
 
 In the future I hope to alter this into some sort of importer, so that the newly generated footprint can be inserted directly into the pcb lay-out.<br>
 
-<b>Screenshots.</b><br>
-Here are some screenshots of pcb-gfpw made during development.
-
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-1.png">Screenshot of tab 1Footprint</a>
-
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-2.png">Screenshot of tab 2 Pins/Pads</a>
-
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-3.png">Screenshot of tab 3 Thermal Pad</a>
-
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-4.png">Screenshot of tab 4 Silkscreen</a>
-
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-5.png">Screenshot of tab 5 Heels & Toe goals</a>
-
 List of supported footprint types (for now):
 
 BGA, CAPC, CAPM, CAPMP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
 
-There is additional Doxygen information <a href="http://www.xs4all.nl/~ljh4timm/dox_pcb-fpw/index.html">here</a>.
+There is additional information <a href="http://www.xs4all.nl/~ljh4timm/pcb-fpw.html">here</a>.
 
 Last update: April 20th, 2008.
