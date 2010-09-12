@@ -1,4 +1,4 @@
-20081231: added a <a href="http://bert.github.com/pcb-fpw">github page</a> for pcb-fpw.
+20090119: added a <a href="http://bert.github.com/pcb-fpw">github page</a> for pcb-fpw.
 
 20081128: yesterday I got an accout on Lighthouse to keep track of all issues, bugs reports and feature requests.
 The issues are to be found <a href="http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all">here</a>.
