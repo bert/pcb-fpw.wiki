@@ -2,6 +2,4 @@ Welcome to the pcb-fpw wiki!
 
 List of supported footprint types:
 
-BGA, CAPC, CAPM, CAPMP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, RESC, RESM, RESMELF and TO92.
-
-PLCC to be debugged.
+BGA, CAPC, CAPM, CAPMP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
