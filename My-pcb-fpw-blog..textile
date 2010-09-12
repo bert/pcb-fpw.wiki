@@ -1,3 +1,6 @@
+20081128: yesterday I got an accout on Lighthouse to keep track of all issues: bugs reports and feature requests.
+The issues are to be found here; http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all.
+
 20081115: I figured out how to put images in the Wiki.  Hopefully the User Manual is much better readable now :)
 
 20081107: I updated the User Manual and tried to copy the User Manual to a wiki page.  I didn't get the images loaded in a proper way.  I will have to dig out the reason behind this later :)
