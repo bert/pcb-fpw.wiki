@@ -1,5 +1,9 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
+20100120: I started with investigating how to setup and use a database in SQL containing fpw data.
+One candidate for interfacing is GNOME Data Access version 4.0, also known as libgda, which comes with a sql parser.
+For those who do not have lbgda instaaled we will have to do with a CSV file.
+
 20100114: Another outtage of my Internet connection.  Exchanged some cabling and up and running again.  Now I have only some time to find to exchange the broken NIC to reconnect my devel box.  In the mean time a lot of commits are waiting to be pushed upstream.
 
 20091229: I stumbled upon a thread in the gtk mailing list yesterday, mentioning the lack of a proper gtk "undo/redo" class. I now realize that every GUI should have this fuctionality, maybe even pcb-fpw. Since that moment I looked up/forked some "undo/redo" repositories at github: there is herzi (Sven Herzberg) his <a href="http://github.com/herzi/gundo">gundo</a> and hb (Holger Berndt) his <a href="http://github.com/hb/undo_stack">undo_stack</a>.
