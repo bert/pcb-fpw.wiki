@@ -1,1 +1,1 @@
-2008-09-22: at last, I found time to look at my internet connection and out that not the NIC of my local machine is broken, it's the PCI slot it's sitting in. So I swapped the NIC to an adjacent free slot, and crond was finally able to push almost two months of commits to github.
+2008-09-22: at last, I found time to look at my internet connection and out that not the NIC of my local machine is broken, it's the PCI slot it's sitting in. So I swapped the NIC to an adjacent free slot, and crond was finally able to push almost four months of commits to github.
