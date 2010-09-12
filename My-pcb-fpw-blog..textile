@@ -1,3 +1,6 @@
+20091121: added a fact file to the docs.
+This file is linked from the main wiki page as well.
+
 20090607: released version 0.0.10.
 
 20090126: I signed up and registered pcb-fpw on <a href="http://www.ohloh.net/p/pcb-fpw">Ohloh</a>.
