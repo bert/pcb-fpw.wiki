@@ -1,3 +1,5 @@
+20090607: released version 0.0.10.
+
 20090126: I signed up and registered pcb-fpw on <a href="http://www.ohloh.net/p/pcb-fpw">Ohloh</a>.
 If you happen to pass by, you can look at the project statistics :)
 
