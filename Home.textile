@@ -14,6 +14,6 @@ In the future I hope to alter this into some sort of importer, so that the newly
 
 <b>List of supported footprint types:</b>
 
-BGA, CAPC, CAPM, CAPMP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
+BGA, CAPC, CAPM, CAPMP, CON_DIL, CON_DIP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
 
 There is additional information <a href="http://www.xs4all.nl/~ljh4timm/pcb-fpw.html">here</a>.
