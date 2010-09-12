@@ -23,7 +23,7 @@ There is additional information at the "pcb-fpw homepage":http://www.xs4all.nl/~
 
 All Issues and the roadmap (milestones) can be found at the "Lighthouse":http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all pages.
 
-Project, code, usage and other statistics can be found at "Ohloh":http://www.ohloh.net/p/pcb-fpw
+Project analysis and statistics, lines of code count, user base and other stuff can be found at "Ohloh":http://www.ohloh.net/p/pcb-fpw
 
 <hr>
 Last update: June 21st, 2009.
