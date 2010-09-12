@@ -18,16 +18,11 @@ In the future I hope to alter this into some sort of importer, so that the newly
 
 BGA, CAPC, CAPM, CAPMP, CON_DIL, CON_DIP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF, SOT and TO92.
 
-There is additional information at the 
-"pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html
-where a web version of the 
-"User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html
-lives.
+There is additional information at the "pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html where a web version of the 
+"User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html lives.
 
-Issues and roadmap (milestones) can be found at the 
-"Lighthouse":http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all
-pages.
+Issues and roadmap (milestones) can be found at the "Lighthouse":http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all pages.
 
 <hr>
-Last update: December 4th, 2008.
+Last update: June 16th, 2009.
 <hr>
