@@ -1,6 +1,6 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
-20091229: I stumbled upon a thread in the gtk mailing list yesterday, mentioning the lack of a proper gtk "undo/redo" class. I realized that every GUI should have this fuctionality, maybe even pcb-fpw. Since that moment I looked up/forked some "undo/redo" repositories at github: there is herzi (Sven Herzberg) his gundo and hb (Holger Berndt) his undo_stack.
+20091229: I stumbled upon a thread in the gtk mailing list yesterday, mentioning the lack of a proper gtk "undo/redo" class. I realized that every GUI should have this fuctionality, maybe even pcb-fpw. Since that moment I looked up/forked some "undo/redo" repositories at github: there is herzi (Sven Herzberg) his <a href="http://github.com/herzi/gundo">gundo</a> and hb (Holger Berndt) his undo_stack.
 
 20091208: I broke the config of eth0 on my devel box, so no commits on code uploaded to github until I have solved this one :(
 Maybe time to do some adding of package data in the time off line.
