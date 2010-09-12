@@ -12,7 +12,7 @@ pcb-fpw does compile and generates footprints for a number of packages (not all,
 
 <b>List of supported footprint types:</b>
 
-BGA, CAPC, CAPM, CAPMP, CON_DIL, CON_DIP, CON_HDR, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF, SOT and TO92.
+BGA, CAPC, CAPM, CAPMP, CON_DIL, CON_DIP, CON_HDR, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RES, RESC, RESM, RESMELF, SOT and TO92.
 
 There is additional information at the "pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html where a web version of the 
 "User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html lives.
