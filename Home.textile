@@ -4,14 +4,14 @@ pcb-fpw is yet another footprintwizard for PCB.
 
 fpw is a CLI based version for the creation of footprint files used by the pcb layout editor. pcb-gfpw (gtkfootprintwizard) is a GTK based version (eye-candy).<br>
 For now this is a project with an "under construction" status.<br>
-pcb-fpw does compile and generates footprints for a number of packages (not all).<br>
+pcb-fpw does compile and generates footprints for a number of packages (not all, see below for a list of supported footprints).<br>
 The CLI is not heavily tested and debugged as of yet, maybe this can be done in the 0.0.6 version.<br>
 In the future I hope to alter this into some sort of importer, so that the newly generated footprint can be inserted directly into the pcb lay-out.<br>
 <p>
-List of supported footprint types:<br>
+List of supported footprint types (for now):<br>
 
 BGA, CAPC, CAPM, CAPMP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
 
-There is Doxygen information <a href="http://www.xs4all.nl/~ljh4timm/dox_pcb-fpw/index.html">here</a>.<br>
+There is additional Doxygen information <a href="http://www.xs4all.nl/~ljh4timm/dox_pcb-fpw/index.html">here</a>.<br>
 
 Last update: April 20th, 2008.
