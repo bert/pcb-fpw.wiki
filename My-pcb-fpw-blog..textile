@@ -1,4 +1,4 @@
-20091121: added a fact file to the docs.
+20091121: added a fact file to the docs directory.
 This file is linked from the main wiki page as well.
 
 20090607: released version 0.0.10.
