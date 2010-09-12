@@ -1,6 +1,6 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
-20091229: I stumbled upon a thread in the gtk mailing list yesterday, mentioning the lack of a proper gtk "undo/redo" class. I realized that every GUI should have this fuctionality, maybe even pcb-fpw. Since that moment I looked up/forked some "undo/redo" repositories at github: there is herzi (Sven Herzberg) his <a href="http://github.com/herzi/gundo">gundo</a> and hb (Holger Berndt) his <a href="http://github.com/hb/undo_stack">undo_stack</a>.
+20091229: I stumbled upon a thread in the gtk mailing list yesterday, mentioning the lack of a proper gtk "undo/redo" class. I now realize that every GUI should have this fuctionality, maybe even pcb-fpw. Since that moment I looked up/forked some "undo/redo" repositories at github: there is herzi (Sven Herzberg) his <a href="http://github.com/herzi/gundo">gundo</a> and hb (Holger Berndt) his <a href="http://github.com/hb/undo_stack">undo_stack</a>.
 
 20091208: I broke the config of eth0 on my devel box, so no commits on code uploaded to github until I have solved this one :(
 Maybe time to do some adding of package data in the time off line.
@@ -15,7 +15,7 @@ If you happen to pass by, you can look at the project statistics :)
 
 20090119: added a <a href="http://bert.github.com/pcb-fpw">github page</a> for pcb-fpw.
 
-20081128: yesterday I got an accout on Lighthouse to keep track of all issues, bugs reports and feature requests.
+20081128: yesterday I got an account on Lighthouse to keep track of all issues, bugs reports and feature requests.
 The issues are to be found <a href="http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all">here</a>.
 
 20081115: I figured out how to put images in the Wiki.  Hopefully the User Manual is much better readable now :)
