@@ -21,7 +21,7 @@ BGA, CAPC, CAPM, CAPMP, CON_DIL, CON_DIP, CON_HDR, DIOM, DIOMELF, DIP, INDC, IND
 There is additional information at the "pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html where a web version of the 
 "User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html lives.
 
-All Issues and the roadmap (milestones) can be found at the Lighthouse":http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all pages.
+All Issues and the roadmap (milestones) can be found at the "Lighthouse":http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all pages.
 
 <hr>
 Last update: June 16th, 2009.
