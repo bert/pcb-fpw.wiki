@@ -6,7 +6,7 @@
 This way I think it will be easier to implement a preview window, maybe even copy the preview code from pcb and tweak it a bit.
 The dimensions image (splash screen of the Tux wizard) got plonked in favour of a separate dimensions window.
 Weird thing is that I can't get the pre-cooked dimension images of of some packages loaded because for some odd reason the image is not found.
-Haybe this something todo with the path or the installation done in the makefiles.
+Maybe this something todo with the path or the installation done in the makefiles.
 
 20080922: at last, I found time to look at my internet connection and found that not the NIC of my local machine is broken, it's the PCI slot it's sitting in. So I swapped the NIC to an adjacent free slot, and crond was finally able to push almost two months of commits from my local pcb-fpw repo to github.
 
