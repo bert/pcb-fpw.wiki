@@ -12,4 +12,6 @@ List of supported footprint types:<br>
 
 BGA, CAPC, CAPM, CAPMP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
 
-There is Doxygen information at: "http://www.xs4all.nl/~ljh4timm/dox_pcb-fpw/index.html".
+There is Doxygen information <a href="http://www.xs4all.nl/~ljh4timm/dox_pcb-fpw/index.html">here</a>.<br>
+
+Last update: April 20th, 2008.
