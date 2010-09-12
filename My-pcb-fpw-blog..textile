@@ -1,6 +1,7 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
 20100131: On-line again :) it turned out to be another pci slot having unreliable connections, moved the NIC to an adjacent slot, which is not that stable either (dropping packets every now and then). It looks like it works. Do not touch. YMMV.
+Oh, and BTW, I pushed 100+ pending commits.
 
 20100120: I started with investigating how to setup and use a database in SQL containing fpw data.
 One candidate for interfacing is GNOME Data Access version 4.0, also known as libgda, which comes with a sql parser.
