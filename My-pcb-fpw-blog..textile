@@ -1,3 +1,5 @@
+20081107: updated the User Manual.  Tried to copy the User Manual to a wiki page.  I didn't get the images loaded in a proper way.  I will have to dig out the reason behind this later :)
+
 20081102: I implemented a function registering feature.  It's not fully operational as of yet, it's lingering in there without being called upon duty.  That may come in the not to distant future.  I have plans to use it for making the package type dependent files/functions loadable as shared objects at startup in a similar way pcb loads it's plug-ins. Even better would be to load the file/functions upon the actual request, that would be lean !
 
 20081027: major changes on the GUI and I copied some structs from pcb.
