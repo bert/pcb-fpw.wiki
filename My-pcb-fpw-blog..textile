@@ -1,7 +1,7 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
-20091208: I broke the config of eth0 on my devel box, so no commits on code ntil I solved his one :(
-maybe time to do some adding of package data in the time off line.
+20091208: I broke the config of eth0 on my devel box, so no commits on code until I solved this one :(
+Maybe time to do some adding of package data in the time off line.
 
 20091121: added a fact file to the docs directory.
 This file is linked from the main wiki page as well.
