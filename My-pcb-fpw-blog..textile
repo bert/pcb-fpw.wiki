@@ -1,3 +1,6 @@
+20090126: I signed up and registered pcb-fpw on <a href="http://www.ohloh.net/p/pcb-fpw">Ohloh.
+If you happen to pass by you can look at the stats :)
+
 20090119: added a <a href="http://bert.github.com/pcb-fpw">github page</a> for pcb-fpw.
 
 20081128: yesterday I got an accout on Lighthouse to keep track of all issues, bugs reports and feature requests.
