@@ -1,5 +1,5 @@
 20081128: yesterday I got an accout on Lighthouse to keep track of all issues: bugs reports and feature requests.
-The issues are to be found here: http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all.
+The issues are to be found <a href="http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all">here</a>.
 
 20081115: I figured out how to put images in the Wiki.  Hopefully the User Manual is much better readable now :)
 
