@@ -15,15 +15,15 @@ In the future I hope to alter this into some sort of importer, so that the newly
 <b>Screenshots.</b><br>
 Here are some screenshots of pcb-gfpw made during development.
 
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-1.png">Screenshot of tab 1"Footprint"</a>
+<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-1.png">Screenshot of tab 1Footprint</a>
 
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-2.png">Screenshot of tab 2 "Pins/Pads"</a>
+<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-2.png">Screenshot of tab 2 Pins/Pads</a>
 
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-3.png">Screenshot of tab 3 "Thermal Pad"</a>
+<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-3.png">Screenshot of tab 3 Thermal Pad</a>
 
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-4.png">Screenshot of tab 4 "Silkscreen"</a>
+<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-4.png">Screenshot of tab 4 Silkscreen</a>
 
-<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-5.png">Screenshot of tab 5 "Heels & Toe goals"</a>
+<a href="http://www.xs4all.nl/~ljh4timm/Screenshot-5.png">Screenshot of tab 5 Heels & Toe goals</a>
 
 List of supported footprint types (for now):
 
