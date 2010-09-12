@@ -12,7 +12,7 @@ The CLI is not heavily tested and debugged as of yet, maybe this can be done in 
 
 In the future I hope to alter this into some sort of importer, so that the newly generated footprint can be inserted directly into the pcb lay-out.<br>
 
-List of supported footprint types (for now):
+<b>List of supported footprint types (for now):</b>
 
 BGA, CAPC, CAPM, CAPMP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
 
