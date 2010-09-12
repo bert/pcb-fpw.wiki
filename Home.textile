@@ -8,6 +8,8 @@ pcb-gfpw (GtkFootPrintWizard) is a GTK based version (eye-candy).
 
 For now this is a project with an "under construction" status.
 
+Here are some "facts":http://github.com/bert/pcb-fpw/raw/master/doc/pcb-fpw_facts.html about pcb-fpw.
+
 pcb-fpw does compile and generates footprints for a number of packages (not all, see below for a list of supported footprints).
 
 <b>List of supported footprint types:</b>
