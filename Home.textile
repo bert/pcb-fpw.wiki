@@ -17,5 +17,3 @@ In the future I hope to alter this into some sort of importer, so that the newly
 BGA, CAPC, CAPM, CAPMP, DIOM, DIOMELF, DIP, INDC, INDM, INDP, PGA, PLCC, RESC, RESM, RESMELF and TO92.
 
 There is additional information <a href="http://www.xs4all.nl/~ljh4timm/pcb-fpw.html">here</a>.
-
-Last update: April 20th, 2008.
