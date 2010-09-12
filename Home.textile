@@ -4,7 +4,7 @@ pcb-fpw is yet another footprintwizard for the PCB lay-out editor.
 
 fpw is a Command Line Interface (CLI) based version for the (batch) creation of footprint files. 
 
-pcb-gfpw (gtkfootprintwizard) is a GTK based version (eye-candy).
+pcb-gfpw (GtkFootPrintWizard) is a GTK based version (eye-candy).
 
 For now this is a project with an "under construction" status.
 
