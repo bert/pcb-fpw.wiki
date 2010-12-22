@@ -8,7 +8,7 @@ pcb-gfpw (GtkFootPrintWizard) is a GTK based version (eye-candy).
 
 For now this is a project with an "under construction" status.
 
-Here are some "facts":http://github.com/bert/pcb-fpw/ about pcb-fpw.
+Here are some "facts":http://bert.github.com/pcb-fpw/ about pcb-fpw.
 
 There is additional information at the "pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html where a web version of the 
 "User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html lives.
