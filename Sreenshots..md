@@ -1,4 +1,6 @@
 Some screenshots.
 
-Screenshot from Tab 1 "Footprint":http://www.xs4all.nl/~ljh4timm/pcb-fpw/Screenshot-1.png
+[[http://www.xs4all.nl/~ljh4timm/pcb-fpw/Screenshot-1.png]]
+
+Screenshot from Tab 1 "Footprint".
 
