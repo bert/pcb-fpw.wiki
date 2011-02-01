@@ -1,0 +1,209 @@
+Kicad "Module" file format (a.k.a. footprint file).
+
+Description =start by:
+$MODULE <module name>
+...
+and ends with
+...
+$EndMODULE  <module name>
+
+Module description has four sections:
+1.General description (fixed size)
+2.Field description (variable size)
+3.Drawing description (variable size)
+4.Pad description. (variable size)
+5.3D shape information.
+
+Note:
+All coordinates are relative to the module position (insertion point, or mark in gEDA pcb).
+Its means the coordinates of segments, pads, texts ... are given for a module in position 0, rotation 0.
+If a module is rotated or mirrored, real coordinates must be computed according to the real position and rotation.
+
+
+General description:
+
+$MODULE <module lib name>
+Po Xpos Ypos Orientation(0.1deg) Layer TimeStamp Attribut1Attribut2
+  Attribut1 = ~or 'F' for autoplace (F = Fixed, ~= moveable)
+  Attribut2 = ~or 'P' for autoplace (P = autoplaced)
+Li <module lib name>
+Cd comment description (displayed when browsing libraries)
+Kw Keyword1 Keyword2 ... (for footprint selection by keywords)
+Sc TimeStampOp
+Op <rotation cost 90 deg> <rotation cost 180 deg> for auto place.
+  rotation cost = 0 (no rotation allowed) to 10 (null cost)
+
+Note:
+Usually, components are on layer 15 (component layer) or 0 (copper layer).
+If the component is on layer 0, it is"mirrored". The "mirror axis is the X axis.
+
+
+Field Description:
+
+There are 2 to 12 fields
+Field 0 = component reference (U1, R5 ...) (required)
+Field 1 = component value (10K, 74LS02 ...) (required)
+Other fields (optional) are comments.
+
+Format:
+T<field number> <Xpos> <Ypos> <Xsize> <Ysize> <rotation> <penWidth> N <visible> <layer> "text"
+
+Field            Units                                   Meaning
+field number  enumeration                         0=>reference, 1=>value, etc.
+Xpos            tenths of mils (.0001 inches)  The horizontal offset relative to the module's overall position
+Ypos            tenths of mils (.0001 inches)  The vertical offset relative to the module's overall position
+Xsize           tenths of mils (.0001 inches)  The horizontal size of the character 'M'
+Ysize           tenths of mils (.0001 inches)  The vertical size of the character 'M'
+rotation        tenths of degrees                  Angular rotation from horizontal, counterclockwise
+penWidth      tenths of mils (.0001 inches)  Width of the pen used to draw characters
+N                none                                    flag for the parser?
+visible          boolean                                I=> invisible, V=> visible
+layer            enumeration                          see layer numbers above
+
+Examples:
+T0 500 -3000 1030 629 2700 120 N V 21 "P1"          T0 => reference
+T1 0 3000 1201 825 2700 120 N V 21 "CONN_6"     T1 => value
+
+
+Drawing track entities:
+Tells how to draw module shape.
+Drawing track entities are segment, circle, arc.
+
+DS -6000 -1500 -6000 1500 120 21  ; DS is a Draw Segment:  DS Xstart Ystart Xend Yend Width Layer
+DS 6000 1500 6000 -1500 120 21    ; An other Draw Segment
+
+Other Drawing track entities are:
+
+DC ox oy fx fy w                          ; DC is a Draw Circle:  DC Xcentre Ycentre Xpoint Ypoint Width Layer
+
+DA x0 y0 x1 y1 angle width layer    ; DA is a Draw Arc:  DA  x0,y0 = Start point x1,y1 = end point
+
+
+Pad Descriptions:
+All the pads of this footprint are listed here
+(Many $PAD/$EndPAD sections follow here) ...
+See $PAD description.
+
+
+$SHAPE3D
+3D shape informations:
+The real shape description is a vrml file, build by Wings3d.
+This shape can be scaled, moved and rotated.
+This is because a single 3D shape can be used for many footprints (for instance, we use the shape resistor.wrl for several resistor footprints, by tuning the X, Y, Z scale of the 3D shape according to the different size of resistor footprints).
+Some smd footprints are using this feature.
+For the same reasons, the 3D shape can be moved (by the move factor) and/or rotated.
+Real shape unit is 0.1 inch or 100 mil (1 unit vrml = 0.1 inch = 2.54 millimeter).
+An other reason exists: when a footprint is very big (for example a big connector) or very small (a small SMD resistor) we must create a 3D shape small or bigger than real size, in order to use easily the 3D modeler.
+
+$SHAPE3D                                       ; Start description
+Na "device/bornier_6.wrl"                    ; FileName (default path is kicad/modules/packages3d/)
+Sc 1.000000 1.000000 1.000000          ; X Y Z scale factor
+Of 0.000000 0.000000 0.000000          ; X Y Z offset (move vector, in 3D units (0.1 inch))
+Ro 0.000000 0.000000 0.000000          ; X Y Z rotation (in degree)
+$EndSHAPE3D                                 ; End description
+
+The 3D shape coordinates are relative to the footprint coordinates.
+The 3D shape must be scale, moved and rotated according to the parameters Sc Of and Ro,
+and after moved and rotated according to the footprint coordinates and rotation.
+If the footprint is « inverted » (that is, located on copper side) the 3D shape must be « inverted » too.
+Note:
+A footprint may have several 3D shapes (for instance an integrated circuit and his socket).
+
+
+$PAD
+Pads have different shapes and attributes.
+Pad shapes are:
+Circle.
+Oblong(or oval).
+Rectangular (Square is a special rectangle with equal length sides).
+Trapeze.
+
+Pad attributes are:
+Normal (Has usually a hole)
+Smd (used for Surface Mounted Devices). Has no hole.
+Connector (used for connectors like a PC Board Bus connector)
+Mechanical. (Like a hole for mechanical use)
+And shape can be draw with an offset related to the drilling hole. 
+The hole shape is round or oblong
+
+$PAD                                      ; Start description
+Sh "2" C 1500 1500 0 0 2700      ; Shape: <pad name> shape Xsize Ysize Xdelta Ydelta Orientation
+Dr 600 0 0                               ; Drill <Pad drill> Xoffset Yoffset (round hole)
+                                              ; or 
+Dr 600 0 0 O 600 650                ; Drill <Pad drill.x> Xoffset Yoffset <Hole shape> <Pad drill.x> <Pad drill.y> (oblong hole)
+At STD N 00E0FFFF                ; Attributes: <Pad type> N <layer mask>
+Ne 8 "GND"                             ; Net reference of the pad: <netnumber> <net name>
+Po -3000 0                               ; X_pos Y_pos (relative to the module position)
+$EndPAD                                 ; End description
+
+Note:
+<Pad type> is the Pad Attribute.
+  It is one of: "STD" "SMD" "CONN" "HOLE" "MECA".
+Shape is one of:
+C (circle)
+R (Rectangular).
+O (Oblong)
+T (Trapèze)
+Hole shape = O (O for Oblong)
+
+Example:
+$PAD
+Sh "3" C 1500 1500 0 0 2700
+Dr 600 0 0
+At STD N 00E0FFFF
+Ne 10 "TD0_1"
+Po -1000 0
+$EndPAD
+
+
+Graphic items:
+There are drawing items like segments, circles, texts, targets and cotations.
+
+
+$DRAWSEGMENT
+Draw segments are :
+- segments (straight line)
+- circles
+- arcs
+
+
+Line:
+$DRAWSEGMENT                           ; Start description
+Po 0 67500 39000 65500 39000 120    ; Position shape Xstart Ystart Xend Yend width
+De 28 0 900 0 0                               ; Description layer type angle timestamp status
+$EndDRAWSEGMENT                      ; End description
+
+Note:
+shape = 0
+Angle is used only for arc segments (unused for line, left for compatibility).
+
+
+Circle:
+$DRAWSEGMENT                                ; Start description
+Po 1 67500 39000 65500 39000 120         ; Position shape Xcentre Ycentre Xend Yend width
+De 28 0 900 0 0                                    ; Description layer type angle timestamp status
+$EndDRAWSEGMENT                          ; End description
+
+Note:
+shape = 1
+Angle is used only for arc segments (unused for circle, left for compatibility).
+End is a point of this circle. (If Xend or Yend is 0, the other coordinate is the radius).
+
+
+Arc:
+$DRAWSEGMENT                                 ; Start description
+Po 2 67500 39000 65500 39000 120          ; Position shape Xstart Ystart Xend Yend width
+De 28 0 900 0 0                                     ; Description layer type angle timestamp status
+$EndDRAWSEGMENT                           ; End description
+
+Note:
+shape = 2
+start and end are the 2 points of the arc. angle is the arc angle (in 0.1 degree). Center coordinates are computed by pcbnew from start, end and angle.
+Currently, only 90 degrees arcs are supported.(thereby, angle = 900)
+
+Example:
+$DRAWSEGMENT
+Po 0 67500 34000 67500 39000 120
+De 28 0 900 0
+$EndDRAWSEGMENT
+
