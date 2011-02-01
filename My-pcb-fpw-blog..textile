@@ -1,6 +1,6 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
-20110201: Somebody mentioned the option for generating Kicad "footprints" (they're called Module in Kicad).
+20110201: Somebody mentioned the option for generating Kicad "footprints" (they're called Modules in Kicad).
 I started looking into the Kicad file formats and it look doable to me ;-)
 I even considered creating a plug-in for pcb to export [selected, all] elements to a Kicad or pcb file.
 
