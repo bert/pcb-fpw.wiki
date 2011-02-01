@@ -1,20 +1,31 @@
 Kicad "Module" file format (a.k.a. footprint file).
 
 Description =start by:
+
 $MODULE <module name>
+
 ...
+
 and ends with
+
 ...
+
 $EndMODULE  <module name>
 
 Module description has four sections:
+
 1.General description (fixed size)
+
 2.Field description (variable size)
+
 3.Drawing description (variable size)
+
 4.Pad description. (variable size)
+
 5.3D shape information.
 
 Note:
+
 All coordinates are relative to the module position (insertion point, or mark in gEDA pcb).
 Its means the coordinates of segments, pads, texts ... are given for a module in position 0, rotation 0.
 If a module is rotated or mirrored, real coordinates must be computed according to the real position and rotation.
@@ -23,13 +34,19 @@ If a module is rotated or mirrored, real coordinates must be computed according 
 General description:
 
 $MODULE <module lib name>
+
 Po Xpos Ypos Orientation(0.1deg) Layer TimeStamp Attribut1Attribut2
   Attribut1 = ~or 'F' for autoplace (F = Fixed, ~= moveable)
   Attribut2 = ~or 'P' for autoplace (P = autoplaced)
+
 Li <module lib name>
+
 Cd comment description (displayed when browsing libraries)
+
 Kw Keyword1 Keyword2 ... (for footprint selection by keywords)
+
 Sc TimeStampOp
+
 Op <rotation cost 90 deg> <rotation cost 180 deg> for auto place.
   rotation cost = 0 (no rotation allowed) to 10 (null cost)
 
