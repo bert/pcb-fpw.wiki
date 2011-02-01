@@ -1,4 +1,4 @@
-Kicad "Module" file format (a.k.a. footprint file).
+# Kicad "Module" file format (a.k.a. footprint file).
 
 Description =start by:
 
