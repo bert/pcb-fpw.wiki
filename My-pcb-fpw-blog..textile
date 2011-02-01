@@ -1,5 +1,10 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
+20110201: Somebody mentioned the option for generating Kicad "footprints" (they're called Module in Kicad).
+I started looking into the Kicad file formats and it look doable to me ;-)
+I even considered creating a plug-in for pcb to export [selected, all] elements to a Kicad or pcb file.
+
+
 20101222: I finally found some time to pick up where I left in the spring. Just adding stuff and improving code by squashing bugs.
 
 20100304: The data disk on my development workstation has gone "Absent WithOut Leave" (AWOL). No information other than a basic direcory structure visible and the information that 77 % disk space is in use, no visible files whatsoever. FWIW, I consider this a disk crash until I have retrieved all of my data into the visible domain. To be continued ....
