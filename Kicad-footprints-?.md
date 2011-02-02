@@ -72,7 +72,7 @@ Other fields (optional) are comments.
 Format:
 
 <pre>
-T<field number> <Xpos> <Ypos> <Xsize> <Ysize> <rotation> <penWidth> N <visible> <layer> "text"
+T \<field number> \<Xpos> <Ypos> <Xsize> <Ysize> <rotation> <penWidth> N <visible> <layer> "text"
 </pre>
 
 Field            Units                                   Meaning
