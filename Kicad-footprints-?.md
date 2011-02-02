@@ -32,6 +32,7 @@ Its means the coordinates of segments, pads, texts ... are given for a module in
 
 If a module is rotated or mirrored, real coordinates must be computed according to the real position and rotation.
 
+<hr>
 
 ### General description.
 
@@ -60,6 +61,7 @@ Usually, components are on layer 15 (component layer) or 0 (copper layer).
 
 If the component is on layer 0, it is"mirrored". The "mirror axis is the X axis.
 
+<hr>
 
 ### Field Description.
 
@@ -105,6 +107,7 @@ T1 0 3000 1201 825 2700 120 N V 21 "CONN_6"
 
 T1 for a value.
 
+<hr>
 
 ### Drawing track entities.
 
