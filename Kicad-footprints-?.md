@@ -74,7 +74,7 @@ Other fields (optional) are comments.
 Format:
 
 <pre>
-T field_number Xpos Ypos Xsize Ysize rotation penWidth N visible layer "text"
+T field_number Xpos Ypos Xsize Ysize Rotation PenWidth N Visibility Layer "text"
 </pre>
 
 <table border>
@@ -84,11 +84,11 @@ T field_number Xpos Ypos Xsize Ysize rotation penWidth N visible layer "text"
 <tr><td>Ypos</td><td>tenths of mils (.0001 inches)</td><td>the vertical offset relative to the module's overall position</td></tr>
 <tr><td>Xsize</td><td>tenths of mils (.0001 inches)</td><td>the horizontal size of the character 'M'</td></tr>
 <tr><td>Ysize</td><td>tenths of mils (.0001 inches)</td><td>the vertical size of the character 'M'</td></tr>
-<tr><td>rotation</td><td>tenths of degrees</td><td>angular rotation from horizontal, counterclockwise</td></tr>
-<tr><td>penWidth</td><td>tenths of mils (.0001 inches)</td><td>width of the pen used to draw characters</td></tr>
+<tr><td>Rotation</td><td>tenths of degrees</td><td>angular rotation from horizontal, counterclockwise</td></tr>
+<tr><td>PenWidth</td><td>tenths of mils (.0001 inches)</td><td>width of the pen used to draw characters</td></tr>
 <tr><td>N</td><td>none</td><td>flag for the parser ?</td></tr>
-<tr><td>visible</td><td>boolean</td><td>"I" = invisible, "V" = visible</td></tr>
-<tr><td>layer</td><td>enumeration</td><td>see layer numbers above</td></tr>
+<tr><td>Visibility</td><td>boolean</td><td>"I" = invisible, "V" = visible</td></tr>
+<tr><td>Layer</td><td>enumeration</td><td>see layer numbers above</td></tr>
 </table>
 
 Examples:
@@ -128,7 +128,7 @@ DS Xstart Ystart Xend Yend Width Layer
 <tr><td>Xend</td><td>tenths of mils (.0001 inches)</td><td>X-coordinate of the end point</td></tr>
 <tr><td>Yend</td><td>tenths of mils (.0001 inches)</td><td>Y-coordinate of the end point</td></tr>
 <tr><td>Width</td><td>tenths of mils (.0001 inches)</td><td>Width of the (trace) segment</td></tr>
-<tr><td>Layer</td><td> </td><td> </td></tr>
+<tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
 
 A Draw Segment example:
