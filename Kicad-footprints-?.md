@@ -1,6 +1,6 @@
 ## The Kicad "Module" file format disected.
 
-Also known as footprint file in gEDA pcb.
+Modules are the "footprints" in a Kicad pcb.
 
 ### Structure.
 
@@ -118,11 +118,24 @@ DS is a Draw Segment:
 DS Xstart Ystart Xend Yend Width Layer
 </pre>
 
+<table border>
+<tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
+<tr><td>DS</td><td>-</td><td>tag for a draw segment</td></tr>
+<tr><td>Xstart</td><td>tenths of mils (.0001 inches)</td><td>X-coordinate of the start point</td></tr>
+<tr><td>Ystart</td><td>tenths of mils (.0001 inches)</td><td>Y-coordinate of the start point</td></tr>
+<tr><td>Xend</td><td>tenths of mils (.0001 inches)</td><td>X-coordinate of the end point</td></tr>
+<tr><td>Yend</td><td>tenths of mils (.0001 inches)</td><td>Y-coordinate of the end point</td></tr>
+<tr><td>Width</td><td>tenths of mils (.0001 inches)</td><td>Width of the (trace) segment</td></tr>
+<tr><td>Layer</td><td> </td><td> </td></tr>
+</table>
+
+A Draw Segment example:
+
 <pre>
 DS -6000 -1500 -6000 1500 120 21
 </pre>
 
-Another Draw Segment
+Another Draw Segment example:
 
 <pre>
 DS 6000 1500 6000 -1500 120 21
