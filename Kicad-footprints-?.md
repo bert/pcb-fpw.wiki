@@ -114,6 +114,8 @@ Drawing track entities are segment, circle, arc.
 
 DS is a Draw Segment:
 
+Format:
+
 <pre>
 DS Xstart Ystart Xend Yend Width Layer
 </pre>
