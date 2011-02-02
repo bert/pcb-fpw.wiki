@@ -148,15 +148,41 @@ DS 6000 1500 6000 -1500 120 21
 
 DC is a Draw Circle:
 
+Format:
+
 <pre>
 DC Xcentre Ycentre Xpoint Ypoint Width Layer
 </pre>
 
+<table border>
+<tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
+<tr><td>DC</td><td>-</td><td>tag for a draw circle</td></tr>
+<tr><td>Xcentre</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>Ycentre</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>Xpoint</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>Ypoint</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>Width</td><td>tenths of mils (.0001 inches)</td><td>Width of the (trace) circle</td></tr>
+<tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
+</table>
+
 DA is a Draw Arc:
 
+Format:
 <pre>
 DA X0 X0 X1 Y1 Angle Width Layer
 </pre>
+
+<table border>
+<tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
+<tr><td>DA</td><td>-</td><td>tag for a draw arc</td></tr>
+<tr><td>X0</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>Y0</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>X1</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>Y1</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>Angle</td><td>tenths of degrees</td><td>angular rotation from horizontal, counterclockwise ?</td></tr>
+<tr><td>Width</td><td>tenths of mils (.0001 inches)</td><td>Width of the (trace) arc</td></tr>
+<tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
+</table>
 
 Where:
 
@@ -164,6 +190,7 @@ X0,Y0 = Start point
 
 Y1,Y1 = end point
 
+<hr>
 
 ### Pad Descriptions.
 
