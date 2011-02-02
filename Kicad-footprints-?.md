@@ -27,7 +27,9 @@ The Module description has four sections:
 Note:
 
 All coordinates are relative to the module position (insertion point, or mark in gEDA pcb).
+
 Its means the coordinates of segments, pads, texts ... are given for a module in position 0, rotation 0.
+
 If a module is rotated or mirrored, real coordinates must be computed according to the real position and rotation.
 
 
@@ -77,21 +79,31 @@ T field_number Xpos Ypos Xsize Ysize rotation penWidth N visible layer "text"
 
 <table border>
 <tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
-<tr><td>field number</td><td>enumeration</td><td>0=>reference, 1=>value, etc.</td></tr>
-<tr><td>Xpos</td><td>tenths of mils (.0001 inches)</td><td>The horizontal offset relative to the module's overall position</td></tr>
-<tr><td>Ypos</td><td>tenths of mils (.0001 inches)</td><td>The vertical offset relative to the module's overall position</td></tr>
-<tr><td>Xsize</td><td>tenths of mils (.0001 inches)</td><td>The horizontal size of the character 'M'</td></tr>
-<tr><td>Ysize</td><td>tenths of mils (.0001 inches)</td><td>The vertical size of the character 'M'</td></tr>
-<tr><td>rotation</td><td>tenths of degrees</td><td>Angular rotation from horizontal, counterclockwise</td></tr>
-<tr><td>penWidth</td><td>tenths of mils (.0001 inches)</td><td>Width of the pen used to draw characters</td></tr>
+<tr><td>field number</td><td>enumeration</td><td>0 => reference, 1 => value, etc.</td></tr>
+<tr><td>Xpos</td><td>tenths of mils (.0001 inches)</td><td>the horizontal offset relative to the module's overall position</td></tr>
+<tr><td>Ypos</td><td>tenths of mils (.0001 inches)</td><td>the vertical offset relative to the module's overall position</td></tr>
+<tr><td>Xsize</td><td>tenths of mils (.0001 inches)</td><td>the horizontal size of the character 'M'</td></tr>
+<tr><td>Ysize</td><td>tenths of mils (.0001 inches)</td><td>the vertical size of the character 'M'</td></tr>
+<tr><td>rotation</td><td>tenths of degrees</td><td>angular rotation from horizontal, counterclockwise</td></tr>
+<tr><td>penWidth</td><td>tenths of mils (.0001 inches)</td><td>width of the pen used to draw characters</td></tr>
 <tr><td>N</td><td>none</td><td>flag for the parser ?</td></tr>
-<tr><td>visible</td><td>boolean</td><td>I=> invisible, V=> visible</td></tr>
+<tr><td>visible</td><td>boolean</td><td>"I" = invisible, "V" = visible</td></tr>
 <tr><td>layer</td><td>enumeration</td><td>see layer numbers above</td></tr>
 </table>
 
 Examples:
-T0 500 -3000 1030 629 2700 120 N V 21 "P1"          T0 => reference
-T1 0 3000 1201 825 2700 120 N V 21 "CONN_6"     T1 => value
+
+<pre>
+T0 500 -3000 1030 629 2700 120 N V 21 "P1"
+</pre>
+
+T0 for a reference designator (refdes).
+
+<pre>
+T1 0 3000 1201 825 2700 120 N V 21 "CONN_6"
+</pre>
+
+T1 for a value.
 
 
 Drawing track entities:
