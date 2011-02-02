@@ -4,16 +4,11 @@ Also known as footprint file in gEDA pcb.
 
 Description =start by:
 
+<pre>
 $MODULE <module name>
-
 ...
-
-and ends with
-
-...
-
 $EndMODULE  <module name>
-
+</pre>
 Module description has four sections:
 
 1.General description (fixed size)
