@@ -219,9 +219,9 @@ An other reason exists: when a footprint is very big (for example a big connecto
 <tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
 <tr><td>$SHAPE3D</td><td>-</td><td>Start description</td></tr>
 <tr><td>Na "device/bornier_6.wrl"</td><td>FileName</td><td>(default path is kicad/modules/packages3d/)</td></tr>
-<tr><td>Sc 1.000000 1.000000 1.000000</td><td> </td><td>X Y Z scale factor</td></tr>
-<tr><td>Of 0.000000 0.000000 0.000000</td><td> </td><td>X Y Z offset (move vector, in 3D units (0.1 inch))</td></tr>
-<tr><td>Ro 0.000000 0.000000 0.000000</td>degree<td> </td><td>X Y Z rotation</td></tr>
+<tr><td>Sc 1.000000 1.000000 1.000000</td><td>-</td><td>X Y Z scale factor</td></tr>
+<tr><td>Of 0.000000 0.000000 0.000000</td><td>3D units (0.1 inch)</td><td>X Y Z offset (move vector)</td></tr>
+<tr><td>Ro 0.000000 0.000000 0.000000</td><td>Degree</td><td>X Y Z rotation</td></tr>
 <tr><td>$EndSHAPE3D</td><td>-</td><td>End description</td></tr>
 </table>
 
