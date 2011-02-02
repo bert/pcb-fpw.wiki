@@ -106,21 +106,49 @@ T1 0 3000 1201 825 2700 120 N V 21 "CONN_6"
 T1 for a value.
 
 
-Drawing track entities:
-Tells how to draw module shape.
+### Drawing track entities.
+
+Defines how to draw module shape.
+
 Drawing track entities are segment, circle, arc.
 
-DS -6000 -1500 -6000 1500 120 21  ; DS is a Draw Segment:  DS Xstart Ystart Xend Yend Width Layer
-DS 6000 1500 6000 -1500 120 21    ; An other Draw Segment
+DS is a Draw Segment:
 
-Other Drawing track entities are:
+<pre>
+DS Xstart Ystart Xend Yend Width Layer
+</pre>
 
-DC ox oy fx fy w                          ; DC is a Draw Circle:  DC Xcentre Ycentre Xpoint Ypoint Width Layer
+<pre>
+DS -6000 -1500 -6000 1500 120 21
+</pre>
 
-DA x0 y0 x1 y1 angle width layer    ; DA is a Draw Arc:  DA  x0,y0 = Start point x1,y1 = end point
+Another Draw Segment
+
+<pre>
+DS 6000 1500 6000 -1500 120 21
+</pre>
+
+DC is a Draw Circle:
+
+<pre>
+DC Xcentre Ycentre Xpoint Ypoint Width Layer
+</pre>
+
+DA is a Draw Arc:
+
+<pre>
+DA X0 X0 X1 Y1 Angle Width Layer
+</pre>
+
+Where:
+
+X0,Y0 = Start point
+
+Y1,Y1 = end point
 
 
-Pad Descriptions:
+### Pad Descriptions.
+
 All the pads of this footprint are listed here
 (Many $PAD/$EndPAD sections follow here) ...
 See $PAD description.
