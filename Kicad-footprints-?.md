@@ -2,6 +2,8 @@
 
 Also known as footprint file in gEDA pcb.
 
+### Structure.
+
 A Kicad module description starts and ends with:
 
 <pre>
@@ -29,7 +31,7 @@ Its means the coordinates of segments, pads, texts ... are given for a module in
 If a module is rotated or mirrored, real coordinates must be computed according to the real position and rotation.
 
 
-### General description
+### General description.
 
 <pre>
 $MODULE <module lib name>
@@ -38,12 +40,12 @@ Li <module lib name>
 Cd comment description
 Kw Keyword1 Keyword2 ...
 Sc TimeStampOp
-Op <rotation cost 90 deg> <rotation cost 180 deg> for auto place.
+Op <rotation cost 90 deg> <rotation cost 180 deg>
 </pre>
 
 Where:
 
-Attribut1 = ~ or 'F' for autoplace (F = Fixed, ~= moveable)
+Attribut1 = ~ or 'F' for autoplace (F = Fixed, ~ = movable)
 
 Attribut2 = ~ or 'P' for autoplace (P = autoplaced)
 
@@ -51,19 +53,27 @@ rotation cost = 0 (no rotation allowed) to 10 (null cost)
 
 
 Note:
+
 Usually, components are on layer 15 (component layer) or 0 (copper layer).
+
 If the component is on layer 0, it is"mirrored". The "mirror axis is the X axis.
 
 
-Field Description:
+### Field Description.
 
 There are 2 to 12 fields
+
 Field 0 = component reference (U1, R5 ...) (required)
+
 Field 1 = component value (10K, 74LS02 ...) (required)
+
 Other fields (optional) are comments.
 
 Format:
+
+<pre>
 T<field number> <Xpos> <Ypos> <Xsize> <Ysize> <rotation> <penWidth> N <visible> <layer> "text"
+</pre>
 
 Field            Units                                   Meaning
 field number  enumeration                         0=>reference, 1=>value, etc.
