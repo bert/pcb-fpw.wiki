@@ -75,7 +75,8 @@ Format:
 T field_number Xpos Ypos Xsize Ysize rotation penWidth N visible layer "text"
 </pre>
 
-Field            Units                                   Meaning
+<table>
+<tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
 field number     enumeration                             0=>reference, 1=>value, etc.
 Xpos             tenths of mils (.0001 inches)           The horizontal offset relative to the module's overall position
 Ypos             tenths of mils (.0001 inches)           The vertical offset relative to the module's overall position
@@ -86,6 +87,7 @@ penWidth         tenths of mils (.0001 inches)           Width of the pen used t
 N                none                                    flag for the parser?
 visible          boolean                                 I=> invisible, V=> visible
 layer            enumeration                             see layer numbers above
+</table>
 
 Examples:
 T0 500 -3000 1030 629 2700 120 N V 21 "P1"          T0 => reference
