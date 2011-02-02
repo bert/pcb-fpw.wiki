@@ -31,22 +31,24 @@ If a module is rotated or mirrored, real coordinates must be computed according 
 
 ### General description
 
+<pre>
 $MODULE <module lib name>
-
-Po Xpos Ypos Orientation(0.1deg) Layer TimeStamp Attribut1Attribut2
-  Attribut1 = ~or 'F' for autoplace (F = Fixed, ~= moveable)
-  Attribut2 = ~or 'P' for autoplace (P = autoplaced)
-
+Po Xpos Ypos Orientation(0.1deg) Layer TimeStamp Attribut1 Attribut2
 Li <module lib name>
-
-Cd comment description (displayed when browsing libraries)
-
-Kw Keyword1 Keyword2 ... (for footprint selection by keywords)
-
+Cd comment description
+Kw Keyword1 Keyword2 ...
 Sc TimeStampOp
-
 Op <rotation cost 90 deg> <rotation cost 180 deg> for auto place.
-  rotation cost = 0 (no rotation allowed) to 10 (null cost)
+</pre>
+
+Where:
+
+Attribut1 = ~ or 'F' for autoplace (F = Fixed, ~= moveable)
+
+Attribut2 = ~ or 'P' for autoplace (P = autoplaced)
+
+rotation cost = 0 (no rotation allowed) to 10 (null cost)
+
 
 Note:
 Usually, components are on layer 15 (component layer) or 0 (copper layer).
