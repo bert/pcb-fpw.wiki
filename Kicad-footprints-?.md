@@ -38,7 +38,7 @@ If a module is rotated or mirrored, real coordinates must be computed according 
 
 <pre>
 $MODULE <module lib name>
-Po Xpos Ypos Orientation(0.1deg) Layer TimeStamp Attribut1 Attribut2
+Po Xpos Ypos Orientation Layer TimeStamp Attribut1 Attribut2
 Li <module lib name>
 Cd comment description
 Kw Keyword1 Keyword2 ...
@@ -157,10 +157,10 @@ DC Xcentre Ycentre Xpoint Ypoint Width Layer
 <table border>
 <tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
 <tr><td>DC</td><td>-</td><td>tag for a draw circle</td></tr>
-<tr><td>Xcentre</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
-<tr><td>Ycentre</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
-<tr><td>Xpoint</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
-<tr><td>Ypoint</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>Xcentre</td><td>tenths of mils (.0001 inches)</td><td>X-coordinate of the centre point</td></tr>
+<tr><td>Ycentre</td><td>tenths of mils (.0001 inches)</td><td>Y-coordinate of the centre point</td></tr>
+<tr><td>Xpoint</td><td>tenths of mils (.0001 inches)</td><td>X-coordinate of the index point</td></tr>
+<tr><td>Ypoint</td><td>tenths of mils (.0001 inches)</td><td>Y-coordinate of the index point</td></tr>
 <tr><td>Width</td><td>tenths of mils (.0001 inches)</td><td>Width of the (trace) circle</td></tr>
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
@@ -175,20 +175,14 @@ DA X0 X0 X1 Y1 Angle Width Layer
 <table border>
 <tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
 <tr><td>DA</td><td>-</td><td>tag for a draw arc</td></tr>
-<tr><td>X0</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
-<tr><td>Y0</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
-<tr><td>X1</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
-<tr><td>Y1</td><td>tenths of mils (.0001 inches)</td><td> </td></tr>
+<tr><td>X0</td><td>tenths of mils (.0001 inches)</td><td>X-coordinate of the start point</td></tr>
+<tr><td>Y0</td><td>tenths of mils (.0001 inches)</td><td>Y-coordinate of the start point</td></tr>
+<tr><td>X1</td><td>tenths of mils (.0001 inches)</td><td>X-coordinate of the end point</td></tr>
+<tr><td>Y1</td><td>tenths of mils (.0001 inches)</td><td>Y-coordinate of the end point</td></tr>
 <tr><td>Angle</td><td>tenths of degrees</td><td>angular rotation from horizontal, counterclockwise ?</td></tr>
 <tr><td>Width</td><td>tenths of mils (.0001 inches)</td><td>Width of the (trace) arc</td></tr>
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
-
-Where:
-
-X0,Y0 = Start point
-
-Y1,Y1 = end point
 
 <hr>
 
