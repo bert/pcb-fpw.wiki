@@ -2,24 +2,25 @@
 
 Also known as footprint file in gEDA pcb.
 
-Description =start by:
+A Kicad module description starts and ends with:
 
 <pre>
 $MODULE <module name>
 ...
 $EndMODULE  <module name>
 </pre>
-Module description has four sections:
 
-1.General description (fixed size)
+The Module description has four sections:
 
-2.Field description (variable size)
+1. General description (fixed size)
 
-3.Drawing description (variable size)
+2. Field description (variable size)
 
-4.Pad description. (variable size)
+3. Drawing description (variable size)
 
-5.3D shape information.
+4. Pad description. (variable size)
+
+5. 3D shape information.
 
 Note:
 
@@ -28,7 +29,7 @@ Its means the coordinates of segments, pads, texts ... are given for a module in
 If a module is rotated or mirrored, real coordinates must be computed according to the real position and rotation.
 
 
-General description:
+### General description
 
 $MODULE <module lib name>
 
