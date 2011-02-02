@@ -1,4 +1,4 @@
-## Kicad "Module" file format.
+## The Kicad "Module" file format disected.
 
 Also known as footprint file in gEDA pcb.
 
