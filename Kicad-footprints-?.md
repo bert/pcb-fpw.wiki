@@ -188,35 +188,55 @@ DA X0 X0 X1 Y1 Angle Width Layer
 
 ### Pad Descriptions.
 
-All the pads of this footprint are listed here
+All the pads of this footprint are listed in this section
+
 (Many $PAD/$EndPAD sections follow here) ...
+
 See $PAD description.
 
+<hr>
 
-$SHAPE3D
+### $SHAPE3D
+
 3D shape informations:
+
 The real shape description is a vrml file, build by Wings3d.
+
 This shape can be scaled, moved and rotated.
-This is because a single 3D shape can be used for many footprints (for instance, we use the shape resistor.wrl for several resistor footprints, by tuning the X, Y, Z scale of the 3D shape according to the different size of resistor footprints).
+
+This is because a single 3D shape can be used for many footprints (for instance, we use the shape resistor.wrl for several resistor 
+footprints, by tuning the X, Y, Z scale of the 3D shape according to the different size of resistor footprints).
+
 Some smd footprints are using this feature.
+
 For the same reasons, the 3D shape can be moved (by the move factor) and/or rotated.
+
 Real shape unit is 0.1 inch or 100 mil (1 unit vrml = 0.1 inch = 2.54 millimeter).
+
 An other reason exists: when a footprint is very big (for example a big connector) or very small (a small SMD resistor) we must create a 3D shape small or bigger than real size, in order to use easily the 3D modeler.
 
-$SHAPE3D                                       ; Start description
-Na "device/bornier_6.wrl"                    ; FileName (default path is kicad/modules/packages3d/)
-Sc 1.000000 1.000000 1.000000          ; X Y Z scale factor
-Of 0.000000 0.000000 0.000000          ; X Y Z offset (move vector, in 3D units (0.1 inch))
-Ro 0.000000 0.000000 0.000000          ; X Y Z rotation (in degree)
-$EndSHAPE3D                                 ; End description
+<table border>
+<tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
+<tr><td>$SHAPE3D</td><td>-</td><td>Start description</td></tr>
+<tr><td>Na "device/bornier_6.wrl"</td><td>FileName</td><td>(default path is kicad/modules/packages3d/)</td></tr>
+<tr><td>Sc 1.000000 1.000000 1.000000</td><td> </td><td>X Y Z scale factor</td></tr>
+<tr><td>Of 0.000000 0.000000 0.000000</td><td> </td><td>X Y Z offset (move vector, in 3D units (0.1 inch))</td></tr>
+<tr><td>Ro 0.000000 0.000000 0.000000</td>degree<td> </td><td>X Y Z rotation</td></tr>
+<tr><td>$EndSHAPE3D</td><td>-</td><td>End description</td></tr>
+</table>
 
 The 3D shape coordinates are relative to the footprint coordinates.
+
 The 3D shape must be scale, moved and rotated according to the parameters Sc Of and Ro,
 and after moved and rotated according to the footprint coordinates and rotation.
+
 If the footprint is « inverted » (that is, located on copper side) the 3D shape must be « inverted » too.
+
 Note:
+
 A footprint may have several 3D shapes (for instance an integrated circuit and his socket).
 
+<hr>
 
 $PAD
 Pads have different shapes and attributes.
