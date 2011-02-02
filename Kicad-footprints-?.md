@@ -75,18 +75,18 @@ Format:
 T field_number Xpos Ypos Xsize Ysize rotation penWidth N visible layer "text"
 </pre>
 
-<table>
+<table border>
 <tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
-field number     enumeration                             0=>reference, 1=>value, etc.
-Xpos             tenths of mils (.0001 inches)           The horizontal offset relative to the module's overall position
-Ypos             tenths of mils (.0001 inches)           The vertical offset relative to the module's overall position
-Xsize            tenths of mils (.0001 inches)           The horizontal size of the character 'M'
-Ysize            tenths of mils (.0001 inches)           The vertical size of the character 'M'
-rotation         tenths of degrees                       Angular rotation from horizontal, counterclockwise
-penWidth         tenths of mils (.0001 inches)           Width of the pen used to draw characters
-N                none                                    flag for the parser?
-visible          boolean                                 I=> invisible, V=> visible
-layer            enumeration                             see layer numbers above
+<tr><td>field number</td><td>enumeration</td><td>0=>reference, 1=>value, etc.</td></tr>
+<tr><td>Xpos</td><td>tenths of mils (.0001 inches)</td><td>The horizontal offset relative to the module's overall position</td></tr>
+<tr><td>Ypos</td><td>tenths of mils (.0001 inches)</td><td>The vertical offset relative to the module's overall position</td></tr>
+<tr><td>Xsize</td><td>tenths of mils (.0001 inches)</td><td>The horizontal size of the character 'M'</td></tr>
+<tr><td>Ysize</td><td>tenths of mils (.0001 inches)</td><td>The vertical size of the character 'M'</td></tr>
+<tr><td>rotation</td><td>tenths of degrees</td><td>Angular rotation from horizontal, counterclockwise</td></tr>
+<tr><td>penWidth</td><td>tenths of mils (.0001 inches)</td><td>Width of the pen used to draw characters</td></tr>
+<tr><td>N</td><td>none</td><td>flag for the parser ?</td></tr>
+<tr><td>visible</td><td>boolean</td><td>I=> invisible, V=> visible</td></tr>
+<tr><td>layer</td><td>enumeration</td><td>see layer numbers above</td></tr>
 </table>
 
 Examples:
