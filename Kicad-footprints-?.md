@@ -59,7 +59,7 @@ Note:
 
 Usually, components are on layer 15 (component layer) or 0 (copper layer).
 
-If the component is on layer 0, it is"mirrored". The "mirror axis is the X axis.
+If the component is on layer 0, it is "mirrored". The "mirror axis is the X axis.
 
 <hr>
 
