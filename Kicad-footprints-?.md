@@ -9,9 +9,9 @@ Pins and pads of the footprint are connected with traces to create the electrica
 A Kicad module description starts and ends with:
 
 <pre>
-$MODULE <module name>
+$MODULE [module name]
 ...
-$EndMODULE  <module name>
+$EndMODULE  [module name]
 </pre>
 
 The Module description has four sections:
@@ -47,7 +47,7 @@ Li <module lib name>
 Cd comment description
 Kw Keyword1 Keyword2 ...
 Sc TimeStampOp
-Op (rotation cost 90 deg) (rotation cost 180 deg)
+Op [rotation cost 90 deg] [rotation cost 180 deg]
 </pre>
 
 Where:
@@ -306,57 +306,3 @@ $EndPAD
 </pre>
 
 <hr>
-
-### Graphic items.
-
-There are drawing items like segments, circles, texts, targets and cotations.
-
-
-$DRAWSEGMENT
-
-Draw segments are :
-- segments (straight line)
-- circles
-- arcs
-
-
-Line:
-$DRAWSEGMENT                           ; Start description
-Po 0 67500 39000 65500 39000 120    ; Position shape Xstart Ystart Xend Yend width
-De 28 0 900 0 0                               ; Description layer type angle timestamp status
-$EndDRAWSEGMENT                      ; End description
-
-Note:
-shape = 0
-Angle is used only for arc segments (unused for line, left for compatibility).
-
-
-Circle:
-$DRAWSEGMENT                                ; Start description
-Po 1 67500 39000 65500 39000 120         ; Position shape Xcentre Ycentre Xend Yend width
-De 28 0 900 0 0                                    ; Description layer type angle timestamp status
-$EndDRAWSEGMENT                          ; End description
-
-Note:
-shape = 1
-Angle is used only for arc segments (unused for circle, left for compatibility).
-End is a point of this circle. (If Xend or Yend is 0, the other coordinate is the radius).
-
-
-Arc:
-$DRAWSEGMENT                                 ; Start description
-Po 2 67500 39000 65500 39000 120          ; Position shape Xstart Ystart Xend Yend width
-De 28 0 900 0 0                                     ; Description layer type angle timestamp status
-$EndDRAWSEGMENT                           ; End description
-
-Note:
-shape = 2
-start and end are the 2 points of the arc. angle is the arc angle (in 0.1 degree). Center coordinates are computed by pcbnew from start, end and angle.
-Currently, only 90 degrees arcs are supported.(thereby, angle = 900)
-
-Example:
-$DRAWSEGMENT
-Po 0 67500 34000 67500 39000 120
-De 28 0 900 0
-$EndDRAWSEGMENT
-
