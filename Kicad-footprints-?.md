@@ -47,7 +47,7 @@ Li <module lib name>
 Cd comment description
 Kw Keyword1 Keyword2 ...
 Sc TimeStampOp
-Op <rotation cost 90 deg> <rotation cost 180 deg>
+Op (rotation cost 90 deg) (rotation cost 180 deg)
 </pre>
 
 Where:
@@ -62,15 +62,11 @@ Where:
 If the component is on layer 0, it is "mirrored".<br>
 The "mirror axis is the X axis.
 </td></tr>
-<tr><td> </td><td> </td><td> </td></tr>
-<tr><td> </td><td> </td><td> </td></tr>
-<tr><td> </td><td> </td><td> </td></tr>
+<tr><td>TimeStamp</td><td> </td><td> </td></tr>
+<tr><td>Attribut1</td><td> </td><td>~ or 'F' for autoplace (F = Fixed, ~ = movable)</td></tr>
+<tr><td>Attribut2</td><td> </td><td>~ or 'P' for autoplace (P = autoplaced)</td></tr>
 <tr><td> </td><td> </td><td> </td></tr>
 </table>
-
-Attribut1 = ~ or 'F' for autoplace (F = Fixed, ~ = movable)
-
-Attribut2 = ~ or 'P' for autoplace (P = autoplaced)
 
 rotation cost = 0 (no rotation allowed) to 10 (null cost)
 
