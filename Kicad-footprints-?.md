@@ -124,7 +124,7 @@ Defines how to draw module shape.
 
 Drawing track entities are segment, circle, arc.
 
-DS is a Draw Segment:
+#### DS is a Draw Segment:
 
 Format:
 
@@ -143,19 +143,7 @@ DS Xstart Ystart Xend Yend Width Layer
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
 
-A Draw Segment example:
-
-<pre>
-DS -6000 -1500 -6000 1500 120 21
-</pre>
-
-Another Draw Segment example:
-
-<pre>
-DS 6000 1500 6000 -1500 120 21
-</pre>
-
-DC is a Draw Circle:
+#### DC is a Draw Circle:
 
 Format:
 
@@ -174,7 +162,7 @@ DC Xcentre Ycentre Xpoint Ypoint Width Layer
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
 
-DA is a Draw Arc:
+#### DA is a Draw Arc:
 
 Format:
 <pre>
@@ -192,6 +180,18 @@ DA X0 X0 X1 Y1 Angle Width Layer
 <tr><td>Width</td><td>tenths of mils (.0001 inches)</td><td>Width of the (trace) arc</td></tr>
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
+
+A Draw Segment example:
+
+<pre>
+DS -6000 -1500 -6000 1500 120 21
+</pre>
+
+Another Draw Segment example:
+
+<pre>
+DS 6000 1500 6000 -1500 120 21
+</pre>
 
 <hr>
 
