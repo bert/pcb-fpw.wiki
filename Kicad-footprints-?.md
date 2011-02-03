@@ -65,10 +65,14 @@ The "mirror axis is the X axis.
 <tr><td>TimeStamp</td><td> </td><td> </td></tr>
 <tr><td>Attribut1</td><td> </td><td>~ or 'F' for autoplace (F = Fixed, ~ = movable)</td></tr>
 <tr><td>Attribut2</td><td> </td><td>~ or 'P' for autoplace (P = autoplaced)</td></tr>
+<tr><td>Li</td><td> </td><td> </td></tr>
+<tr><td>Cd</td><td> </td><td>Comment</td></tr>
+<tr><td>Kw</td><td> </td><td>Keyword(s)</td></tr>
+<tr><td>Sc</td><td> </td><td>Time stamp</td></tr>
+<tr><td>Op</td><td> </td><td>rotation cost = 0 (no rotation allowed) to 10 (null cost)</td></tr>
 <tr><td> </td><td> </td><td> </td></tr>
 </table>
 
-rotation cost = 0 (no rotation allowed) to 10 (null cost)
 
 <hr>
 
