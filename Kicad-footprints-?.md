@@ -38,6 +38,8 @@ If a module is rotated or mirrored whilst laying out a printed circuit board wit
 
 ### Module header.
 
+Format:
+
 <pre>
 $MODULE <module lib name>
 Po Xpos Ypos Orientation Layer TimeStamp Attribut1 Attribut2
@@ -50,18 +52,27 @@ Op <rotation cost 90 deg> <rotation cost 180 deg>
 
 Where:
 
+<table border>
+<tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
+<tr><td>Po</td><td>-</td><td>Position tag</td></tr>
+<tr><td>Xpos</td><td>tenths of mils (.0001 inches)</td><td>X-coordinate of the origin of the module's overall position</td></tr>
+<tr><td>Ypos</td><td>tenths of mils (.0001 inches)</td><td>Y-coordinate of the origin of the module's overall position</td></tr>
+<tr><td>Orientation</td><td>tenths of degrees</td><td>angular rotation from horizontal, counterclockwise</td></tr>
+<tr><td>Layer</td><td>enumeration</td><td>Usually, components are on layer 15 (component layer) or 0 (copper layer).<br>
+If the component is on layer 0, it is "mirrored".<br>
+The "mirror axis is the X axis.
+</td></tr>
+<tr><td> </td><td> </td><td> </td></tr>
+<tr><td> </td><td> </td><td> </td></tr>
+<tr><td> </td><td> </td><td> </td></tr>
+<tr><td> </td><td> </td><td> </td></tr>
+</table>
+
 Attribut1 = ~ or 'F' for autoplace (F = Fixed, ~ = movable)
 
 Attribut2 = ~ or 'P' for autoplace (P = autoplaced)
 
 rotation cost = 0 (no rotation allowed) to 10 (null cost)
-
-
-Note:
-
-Usually, components are on layer 15 (component layer) or 0 (copper layer).
-
-If the component is on layer 0, it is "mirrored". The "mirror axis is the X axis.
 
 <hr>
 
