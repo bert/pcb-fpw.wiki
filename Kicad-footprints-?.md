@@ -1,8 +1,10 @@
-## The Kicad "Module" file format disected.
+## The Kicad "Module" file format described.
 
-Modules are the "footprints" in a Kicad pcb.
+Modules are the "footprints" used by Kicad for laying out a printed circuit board.
 
-### Structure.
+Pins and pads of the footprint are connected with traces to create the electrical connectivity of the parts.
+
+### General structure.
 
 A Kicad module description starts and ends with:
 
@@ -14,27 +16,27 @@ $EndMODULE  <module name>
 
 The Module description has four sections:
 
-1. General description (fixed size)
+1. Module header (fixed size).
 
-2. Field description (variable size)
+2. Field description (variable size).
 
-3. Drawing description (variable size)
+3. Drawing track entities description (variable size).
 
-4. Pad description. (variable size)
+4. Pad description (variable size).
 
-5. 3D shape information.
+5. 3D shape information (variable size).
 
 Note:
 
-All coordinates are relative to the module position (insertion point, or mark in gEDA pcb).
+All coordinates are relative to the module position (insertion point).
 
-Its means the coordinates of segments, pads, texts ... are given for a module in position 0, rotation 0.
+Its means the coordinates of segments, pads, texts ... are given for a module in position 0, 0 and with a rotation of 0 degrees.
 
-If a module is rotated or mirrored, real coordinates must be computed according to the real position and rotation.
+If a module is rotated or mirrored whilst laying out a printed circuit board with Kicad, real coordinates must be computed according to the real position and rotation.
 
 <hr>
 
-### General description.
+### Module header.
 
 <pre>
 $MODULE <module lib name>
@@ -196,9 +198,7 @@ See $PAD description.
 
 <hr>
 
-### $SHAPE3D
-
-3D shape informations:
+### 3D shape informations.
 
 The real shape description is a vrml file, build by Wings3d.
 
@@ -238,20 +238,24 @@ A footprint may have several 3D shapes (for instance an integrated circuit and h
 
 <hr>
 
-$PAD
+### $PAD
+
 Pads have different shapes and attributes.
-Pad shapes are:
-Circle.
-Oblong(or oval).
-Rectangular (Square is a special rectangle with equal length sides).
-Trapeze.
+
+Pad shapes are: Circle, Oblong(or oval), Rectangular (Square is a special rectangle with equal length sides), Trapeze.
 
 Pad attributes are:
-Normal (Has usually a hole)
-Smd (used for Surface Mounted Devices). Has no hole.
+
+Normal (usually has a hole)
+
+Smd (used for Surface Mounted Devices), has no hole.
+
 Connector (used for connectors like a PC Board Bus connector)
-Mechanical. (Like a hole for mechanical use)
-And shape can be draw with an offset related to the drilling hole. 
+
+Mechanical (a hole for mechanical use)
+
+And shape can be drawn with an offset related to the drilling hole. 
+
 The hole shape is round or oblong
 
 $PAD                                      ; Start description
@@ -265,16 +269,26 @@ Po -3000 0                               ; X_pos Y_pos (relative to the module p
 $EndPAD                                 ; End description
 
 Note:
+
 <Pad type> is the Pad Attribute.
+
   It is one of: "STD" "SMD" "CONN" "HOLE" "MECA".
+
 Shape is one of:
+
 C (circle)
+
 R (Rectangular).
+
 O (Oblong)
+
 T (Trapèze)
+
 Hole shape = O (O for Oblong)
 
 Example:
+
+<pre>
 $PAD
 Sh "3" C 1500 1500 0 0 2700
 Dr 600 0 0
@@ -282,13 +296,17 @@ At STD N 00E0FFFF
 Ne 10 "TD0_1"
 Po -1000 0
 $EndPAD
+</pre>
 
+<hr>
 
-Graphic items:
+### Graphic items.
+
 There are drawing items like segments, circles, texts, targets and cotations.
 
 
 $DRAWSEGMENT
+
 Draw segments are :
 - segments (straight line)
 - circles
