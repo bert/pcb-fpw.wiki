@@ -199,9 +199,64 @@ DA X0 X0 X1 Y1 Angle Width Layer
 
 All the pads of this footprint are listed in this section
 
-(Many $PAD/$EndPAD sections follow here) ...
+Pads can have different shapes and attributes.
 
-See $PAD description.
+Pad shapes are: Circle, Oblong(or oval), Rectangular (Square is a special rectangle with equal length sides), Trapeze.
+
+Pad attributes are:
+
+Normal (usually has a hole)
+
+Smd (used for Surface Mounted Devices), has no hole.
+
+Connector (used for connectors like a PC Board Bus connector)
+
+Mechanical (a hole for mechanical use)
+
+And shape can be drawn with an offset related to the drilling hole. 
+
+The hole shape is round or oblong
+
+<table border>
+<tr><td>Field</td><td>Units</td><td>Meaning</td></tr>
+<tr><td>$PAD</td><td> </td><td>Start description</td></tr>
+<tr><td>Sh "2" C 1500 1500 0 0 2700</td><td> </td><td>Shape: [pad name] shape Xsize Ysize Xdelta Ydelta Orientation</td></tr>
+<tr><td>Dr 600 0 0</td><td> </td><td>Drill [Pad drill] Xoffset Yoffset (round hole)</td></tr>
+<tr><td>Dr 600 0 0 O 600 650</td><td> </td><td>Drill [Pad drill.x] Xoffset Yoffset [Hole shape] [Pad drill.x] [Pad drill.y] (oblong hole)</td></tr>
+<tr><td>At STD N 00E0FFFF</td><td> </td><td>Attributes: [Pad type] N [layer mask]</td></tr>
+<tr><td>Ne 8 "GND"</td><td> </td><td>Net reference of the pad: [netnumber] [net name]</td></tr>
+<tr><td>Po -3000 0</td><td> </td><td>X_pos Y_pos (relative to the module position)</td></tr>
+<tr><td>$EndPAD</td><td> </td><td>End description</td></tr>
+</table>
+Note:
+
+<Pad type> is the Pad Attribute.
+
+  It is one of: "STD" "SMD" "CONN" "HOLE" "MECA".
+
+Shape is one of:
+
+C (circle)
+
+R (Rectangular).
+
+O (Oblong)
+
+T (Trapèze)
+
+Hole shape = O (O for Oblong)
+
+Example:
+
+<pre>
+$PAD
+Sh "3" C 1500 1500 0 0 2700
+Dr 600 0 0
+At STD N 00E0FFFF
+Ne 10 "TD0_1"
+Po -1000 0
+$EndPAD
+</pre>
 
 <hr>
 
@@ -242,67 +297,5 @@ If the footprint is « inverted » (that is, located on copper side) the 3D shap
 Note:
 
 A footprint may have several 3D shapes (for instance an integrated circuit and his socket).
-
-<hr>
-
-### $PAD
-
-Pads have different shapes and attributes.
-
-Pad shapes are: Circle, Oblong(or oval), Rectangular (Square is a special rectangle with equal length sides), Trapeze.
-
-Pad attributes are:
-
-Normal (usually has a hole)
-
-Smd (used for Surface Mounted Devices), has no hole.
-
-Connector (used for connectors like a PC Board Bus connector)
-
-Mechanical (a hole for mechanical use)
-
-And shape can be drawn with an offset related to the drilling hole. 
-
-The hole shape is round or oblong
-
-$PAD                                      ; Start description
-Sh "2" C 1500 1500 0 0 2700      ; Shape: <pad name> shape Xsize Ysize Xdelta Ydelta Orientation
-Dr 600 0 0                               ; Drill <Pad drill> Xoffset Yoffset (round hole)
-                                              ; or 
-Dr 600 0 0 O 600 650                ; Drill <Pad drill.x> Xoffset Yoffset <Hole shape> <Pad drill.x> <Pad drill.y> (oblong hole)
-At STD N 00E0FFFF                ; Attributes: <Pad type> N <layer mask>
-Ne 8 "GND"                             ; Net reference of the pad: <netnumber> <net name>
-Po -3000 0                               ; X_pos Y_pos (relative to the module position)
-$EndPAD                                 ; End description
-
-Note:
-
-<Pad type> is the Pad Attribute.
-
-  It is one of: "STD" "SMD" "CONN" "HOLE" "MECA".
-
-Shape is one of:
-
-C (circle)
-
-R (Rectangular).
-
-O (Oblong)
-
-T (Trapèze)
-
-Hole shape = O (O for Oblong)
-
-Example:
-
-<pre>
-$PAD
-Sh "3" C 1500 1500 0 0 2700
-Dr 600 0 0
-At STD N 00E0FFFF
-Ne 10 "TD0_1"
-Po -1000 0
-$EndPAD
-</pre>
 
 <hr>
