@@ -1,3 +1,24 @@
+<h3>A new fpw file format for a better human readable format.</h3>
+
+Readability for humans can be improved by using key-value pairs.
+
+For instance:
+
+<pre>
+footprint_type=DIP
+pad_shape=circular pad
+</pre>
+
+give an instant recognisable of the context of the value.
+  
+Another advantage is that parsing can now be achieved in a "while" loop until the EOF (end of file) condition is reached, and the order of the data becomes less important and thus less sensitive to errors or omissions.
+
+Yet another advantage is that key that are not available in the fpw file will not overwrite default values.
+
+Thus pcb-fpw only reads the data that is in the file, and the rest of the needed data is for the user to complete by filling the entries in the User Interface.
+
+A complete fpw file for a chip capacitor may look like this:
+
 <pre>
 fpw_version=0.0.13
 footprint_filename=CAPC3216X130N.fp
