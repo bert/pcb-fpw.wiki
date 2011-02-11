@@ -4,6 +4,8 @@ Modules are the "footprints" used by Kicad for laying out a printed circuit boar
 
 Pins and pads of the footprint are connected with traces to create the electrical connectivity of the parts.
 
+<hr>
+
 ### General structure.
 
 A Kicad module description starts and ends with:
@@ -14,7 +16,7 @@ $MODULE [module name]
 $EndMODULE  [module name]
 </pre>
 
-The Module description has four sections:
+The Module description has five sections:
 
 1. Module header (fixed size).
 
