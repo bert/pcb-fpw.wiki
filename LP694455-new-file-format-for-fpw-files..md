@@ -9,7 +9,7 @@ footprint_type=DIP
 pad_shape=circular pad
 </pre>
 
-give an instant recognisable of the context of the value.
+give an instant recognition of the context of the value.
   
 Another advantage is that parsing can now be achieved in a "while" loop until the EOF (end of file) condition is reached, and the order of the data becomes less important and thus less sensitive to errors or omissions.
 
