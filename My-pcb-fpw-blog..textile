@@ -1,7 +1,7 @@
 <script src="http://dontbreakthechain.com/share_js/bert/one-up/30547" type="text/javascript" charset="utf-8"></script>
 
 20110211: I started writing my Blueprints for Launchpad (LP) here as Wiki pages.
-The idea behind this is that these Wiki pages will be the first place to look for explanations for the unexpected.
+The idea behind this is that these Wiki pages will be the first place to look for explanations of the unexpected.
 One other thing is that I like the Markdown Wiki pages over the whiteboard in LP.
 So I leave a link to the Wiki page at the LP Blueprint.
 
