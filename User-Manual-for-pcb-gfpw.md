@@ -34,14 +34,12 @@ In a nutshell, the usage of pcb-gfpw comes down to the following:<br>
 <li>Startup the application,
 <li>Fill the apropriate entries in:
   <ul>
-
   <li>The <b>"Footprint"</b> tab,
   <li>The <b>"Pins/pads"</b> tab,
   <li>The <b>"Thermal pad"</b> tab,
   <li>The <b>"Silkscreen"</b> tab,
   <li>The <b>"Heel & Toe goals"</b> tab,
   </ul>
-
 <li>Check the footprint in the preview widget (when and if this is implemented)
 by pressing the <b>"Preview"</b> button,
 <li>Save the footprint file by pressing the <b>"Footprint"</b> button.
@@ -50,9 +48,8 @@ the <b>"Save"</b> button.
 </ul>
 <hr>
 
-
 <h2>Starting up the application.</h2>
-
+<p>
 During the  startup of the application an <b>"About pcb-gfpw"</b> dialog appears, 
 shortly followed by the <b>"main window"</b>.<br>
 <p>
@@ -79,18 +76,14 @@ dialog.
 The main window of the program consists of five tabs with entry fields and a 
 preview drawing area (when and if implemented), and a button bar with five 
 buttons on the lower part of the window.<br>
-
 The titlebar shows the name of a saved footprintwizard file or the text 
 "Unsaved fpw file" if no file has been saved.<br>
-
 An asterisk between brackets "[*]" is shown when the contents of any entry or 
 the state of any checkbutton are changed and no saving has occurred.<br>
-
 <hr>
 
 
 <h2>The "Footprint" tab.</h2>
-
 <p>
 <img src="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/footprint_tab.png">
 <p>
@@ -104,25 +97,21 @@ name is entered yet, or an existing prefix is altered.<br>
 The pcb-fpw program will try to guess which entries are needed for this 
 footprint type and "grey out" the entries and checkbuttons which it thinks are 
 not needed.<br>
-
-<br>
 Notes:<br>
-<ul>
-<li>The footprint types follow a "well known and standard" footprint 
+  <ul>
+  <li>The footprint types follow a "well known and standard" footprint 
 naming convention.<br>
-<li>Entering no footprint type, that is a blank entry, will leave pcb-gfpw 
+  <li>Entering no footprint type, that is a blank entry, will leave pcb-gfpw 
 clueless on how to generate a footprint.<br.
-</ul>
+  </ul>
 <br>
 Disclaimers:<br>
-<ul>
-<li>Only the prefix part of the "well known and standard" naming convention 
+  <ul>
+  <li>Only the prefix part of the "well known and standard" naming convention 
 is used.<br>
-<li>The actual data for creating footprints relies on vendor specific 
+  <li>The actual data for creating footprints relies on vendor specific 
 datasheets (both method and content).<br>
-</ul>
-
-</ul>
+  </ul>
 <br>
 <li>The entry named <b>"Name"</b> will contain the name that the actual 
 footprint file will get when the footprint is saved to disk.<br>
