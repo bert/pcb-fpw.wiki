@@ -267,3 +267,145 @@ status you can think of.
 
 <hr>
 
+<h2>The "Pins/Pads" tab.</h2>
+
+<img src="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/pins_pads_tab.png">
+
+The second tab is named <b>"Pins/Pads"</b> and should be used for the input of  
+information about the number and pattern of pins and/or pads, the shape and 
+clearances.
+
+The first group of entries is for defining a <b>"Pattern"</b> of pins and/or 
+pads.
+
+<ul>
+
+<li>The <b>"Total Pins and Pads"</b> entry is used for displaying the total 
+amount of pins and pads entered in other entries.
+
+It is "greyed out" most of the time, and could have been a label widget as 
+well.
+
+<li>The <b>"Columns"</b> entry is used for entering the number of columns of 
+pins/pads in a footprint.
+
+Example: the number of columns in a "PLCC" package is 2.
+
+<li>The <b>"Rows"</b> entry is used for entering the number of rows of 
+pins/pads in a footprint.
+
+Example: the number of rows in a "PLCC" package is 2.
+
+<li>The <b>"Pitch X-direction"</b> entry is used for entering the pitch of the 
+pins/pads in the X-direction.
+
+Example: the pitch in the X-direction (as in a row) for a "PLCC" package is 
+1.27 mm or 50 mil.
+
+<li>The <b>"Pitch Y-direction"</b> entry is used for entering the pitch of the 
+pins/pads in the Y-direction.
+
+Example: the pitch in the Y-direction (as in a column) for a "PGA" package is 
+2.54 mm or 100 mil.
+ 
+<li>The <b>"Count X-direction"</b> entry is used for entering the number of  
+pins/pads on a row (the X-direction).
+ 
+<li>The <b>"Count Y-direction"</b> entry is used for entering the number of 
+pins/pads on a column (the Y-direction).
+
+<li>The <b>"Pin/pads #1 position"</b> entry is used for entering the location 
+of the #1 pin and/or pad of the package.
+
+It contains pre-defined positions.
+
+<li>The <b>"Pin/pads exceptions"</b> entry is used for entering the pins or 
+pads that are not present at the package.
+
+All exceptions are to be specified individually by a row indicator where the 
+indicator is one or more letters of the alphabet ([A .. Y, AA .. YY] etc. 
+excluding "I", "O", "Q", "S" and "Z"), and a column indicator where the 
+indicator is a member of the positive Natural numbers (N), each exception is 
+separated by a comma (",").
+
+No wildcards ["?","*"] or collections [A1-A5","B2-B6"] allowed, this is left for
+a future enhancement, and kudos if you send in a patch with a (fully tested)
+solution ;-)
+
+Currently the limit is set to a maximum of 10.000 leads, and 80 rows
+(this limit is hard coded for now).
+
+For entering large amounts of exceptions on BGA or PGA footprints, there is a 
+select exception dialog available.
+
+This select exception dialog is invoked by clicking the button left of the 
+text entry.
+
+<img src="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/select_exception_dialog.png">
+
+The above example shows that only the outer two rows/columns of leads of a 100 
+pad (10 rows by 10 columns) BGA package (or all pins for a PGA package) are 
+present.
+
+The 36 exceptions are withdrawn from the total number of pins/pads, and this is 
+reflected in the "total pins and pads" entry after the "refresh" button is 
+clicked.
+
+  <ul>
+
+  <li>The <b>"Close"</B> button will ignore all changes and close the 
+  dialog.
+
+  <li>The <b>"Clear"</B> button will clear all ticks from check boxes in the 
+  dialog (this means: no leads present on this package).
+
+  <li>The <b>"OK"</B> button will accept all changes and close the dialog.
+
+  </ul>
+ 
+</ul>
+
+The second group of entries <b>"Pins"</b> is used for the dimensions of 
+pins (only).
+
+<ul>
+
+<li>The <b>"Pin pad diameter (D)"</b> entry is used for entering the outer 
+diameter of the annulus of the pin.
+
+<li>The <b>"Pin drill diameter (d)"</b> entry is used for entering the inner 
+diameter of the annulus of the pin.
+
+This is also known as the drill diameter.
+ 
+<li>The <b>"Pin #1 square"</b> check button is used for selecting a round or a 
+square #1 pin.
+ 
+</ul>
+
+The last group of entries <b>"Pads"</b> is used for the dimensions of 
+pads (only).
+
+<ul>
+
+<li>The <b>"Pad shape"</b> entry is used for selecting the shape of the 
+pad.
+
+It contains pre-defined pad shapes.
+ 
+<li>The <b>"Pad length (X)"</b> entry is used for entering the length of the 
+pad (in the X-direction).
+ 
+<li>The <b>"Pad width (Y)"</b> entry is used for entering the width of the pad
+(in the Y-direction).
+
+<li>The <b>"Pad clearance"</b> entry is used for entering the clearance between 
+the pad and other (conductive) copper traces or (polygon) surfaces.
+ 
+<li>The <b>"Pad solder mask clearance"</b> entry is used for entering the 
+distance between the pad (copper) and the solder mask (solder resist).
+ 
+</ul>
+
+<hr>
+
