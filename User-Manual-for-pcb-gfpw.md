@@ -377,7 +377,7 @@ thermal pad (in the Y-direction).<br>
 
 <br> 
 <li>The <b>"Pad clearance"</b> entry is used for entering the clearance between 
-the thermal pad and other (conductive) copper traces or (polygon) surfaces.<br>
+the thermal pad (copper) and other (conductive) copper traces or (polygon) surfaces.<br>
 <br> 
 <li>The <b>"Pad solder mask clearance"</b> entry is used for entering the 
 distance between the thermal pad (copper) and the solder mask (solder 
@@ -394,6 +394,9 @@ fiducials on the footprint.<br>
 <br> 
 <li>The <b>"Fiducial pad diameter (D)"</b> entry is used for entering the 
 diameter of the fiducials.<br>
+<br> 
+<li>The <b>"Fiducial pad clearance"</b> entry is used for entering the clearance between 
+the fiducial pad (copper) and other (conductive) copper traces or (polygon) surfaces.<br>
 <br> 
 <li>The <b>"Fiducial solder mask clearance"</b> entry is used for entering the 
 distance between the fiducial pad (copper) and the solder mask (solder 
