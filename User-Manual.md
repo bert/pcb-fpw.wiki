@@ -1,7 +1,5 @@
 <h1>User Manual for pcb-gfpw</h1>
 
-<hr>
-
 <h2>What is "pcb-fpw" ?</h2>
 "pcb-fpw" is a FootPrintWizard for <b>"pcb"</b>.<br>
 <br>
