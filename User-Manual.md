@@ -1,6 +1,4 @@
-<title>User Manual for pcb-gfpw (version 0.0.10)</title>
-
-<h1>User Manual for pcb-gfpw (version 0.0.10)</h1>
+<h1>User Manual for pcb-gfpw</h1>
 
 <hr>
 
