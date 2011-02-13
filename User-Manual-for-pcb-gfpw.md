@@ -56,3 +56,28 @@ the <b>"Save"</b> button.
 
 <hr>
 
+<h2>Starting up the application.</h2>
+
+During the  startup of the application an <b>"About pcb-gfpw"</b> dialog appears, 
+shortly followed by the <b>"main window"</b>.
+
+<img src="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/about_dialog.png">
+
+The <b>"About pcb-gfpw"</b> dialog contains the following buttons:
+
+<ul>
+<li>The <b>"Credits"</b> button: clicking this button raises a 
+
+<a href="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/credits_dialog.png">credits popup dialog</a> in which a message about the names of the authors or translators are given (select the tab of your 
+choice).
+
+<li>The <b>"License"</b> button: clicking this button raises a 
+<a href="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/license_dialog.png">license popup dialog</a> in which a message about the license is given under which pcb-gfpw is distributed.
+
+<li>The <b>"Close"</b> button: clicking this button closes the "About pcb-gfpw"
+dialog.
+
+</ul>
+
+<hr>
+
