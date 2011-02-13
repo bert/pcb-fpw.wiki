@@ -119,9 +119,11 @@ Notes:
 
 <ul>
 <li>The footprint types follow a "well known and standard" footprint 
-naming convention.<br>
+naming convention.
+
 <li>Entering no footprint type, that is a blank entry, will leave pcb-gfpw 
-clueless on how to generate a footprint.<br.
+clueless on how to generate a footprint.
+
 </ul>
 
 
@@ -322,34 +324,43 @@ It contains pre-defined positions.
 <li>The <b>"Pin/pads exceptions"</b> entry is used for entering the pins or 
 pads that are not present at the package.
 
+
 All exceptions are to be specified individually by a row indicator where the 
 indicator is one or more letters of the alphabet ([A .. Y, AA .. YY] etc. 
 excluding "I", "O", "Q", "S" and "Z"), and a column indicator where the 
 indicator is a member of the positive Natural numbers (N), each exception is 
 separated by a comma (",").
 
+
 No wildcards ["?","*"] or collections [A1-A5","B2-B6"] allowed, this is left for
 a future enhancement, and kudos if you send in a patch with a (fully tested)
 solution ;-)
 
+
 Currently the limit is set to a maximum of 10.000 leads, and 80 rows
 (this limit is hard coded for now).
+
 
 For entering large amounts of exceptions on BGA or PGA footprints, there is a 
 select exception dialog available.
 
+
 This select exception dialog is invoked by clicking the button left of the 
 text entry.
 
+
 <img src="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/select_exception_dialog.png">
+
 
 The above example shows that only the outer two rows/columns of leads of a 100 
 pad (10 rows by 10 columns) BGA package (or all pins for a PGA package) are 
 present.
 
+
 The 36 exceptions are withdrawn from the total number of pins/pads, and this is 
 reflected in the "total pins and pads" entry after the "refresh" button is 
 clicked.
+
 
   <ul>
 
