@@ -112,7 +112,7 @@ is used.<br>
   <li>The actual data for creating footprints relies on vendor specific 
 datasheets (both method and content).<br>
   </ul>
-<br>
+</ul>
 <li>The entry named <b>"Name"</b> will contain the name that the actual 
 footprint file will get when the footprint is saved to disk.<br>
 Add characters here to complete the footprint name.<br>
