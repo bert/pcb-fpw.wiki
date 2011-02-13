@@ -11,6 +11,8 @@ placement of parts in a pcb layout.
 "pcb-gfpw" is a GTK GUI version for the interactive creation of footprint files 
 used by the pcb layout application for the placement of parts in a pcb layout.
 
+<hr>
+
 <h2>What is "pcb" ?</h2>
 
 "pcb" is an interactive <b>P</b>rinted <b>C</b>ircuit <b>B</b>oard editor for the
