@@ -83,13 +83,17 @@ dialog.
 
 
 <h2>The "main window".</h2>
+
 The main window of the program consists of five tabs with entry fields and a 
 preview drawing area (when and if implemented), and a button bar with five 
 buttons on the lower part of the window.<br>
+
 The titlebar shows the name of a saved footprintwizard file or the text 
 "Unsaved fpw file" if no file has been saved.<br>
+
 An asterisk between brackets "[*]" is shown when the contents of any entry or 
 the state of any checkbutton are changed and no saving has occurred.<br>
+
 <hr>
 
 
