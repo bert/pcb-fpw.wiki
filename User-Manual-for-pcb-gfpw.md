@@ -68,7 +68,6 @@ shortly followed by the <b>"main window"</b>.<br>
 The <b>"About pcb-gfpw"</b> dialog contains the following buttons:<br>
 <ul>
 <li>The <b>"Credits"</b> button: clicking this button raises a 
-
 <a href="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/credits_dialog.png">credits popup dialog</a> in which a message about the names of the authors or translators are given (select the tab of your 
 choice).<br>
 <br>
@@ -77,13 +76,13 @@ choice).<br>
 <br>
 <li>The <b>"Close"</b> button: clicking this button closes the "About pcb-gfpw"
 dialog.
-
 </ul>
+
 <hr>
 
 
 <h2>The "main window".</h2>
-
+<p>
 The main window of the program consists of five tabs with entry fields and a 
 preview drawing area (when and if implemented), and a button bar with five 
 buttons on the lower part of the window.<br>
