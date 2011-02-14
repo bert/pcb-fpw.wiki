@@ -53,7 +53,7 @@ the <b>"Save"</b> button.
 During the  startup of the application an <b>"About pcb-gfpw"</b> dialog appears, 
 shortly followed by the <b>"main window"</b>.<br>
 <p>
-<img src="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/about_dialog.png">
+<img src="https://github.com/bert/pcb-fpw/blob/master/doc/images/about_dialog.png">
 <p>
 The <b>"About pcb-gfpw"</b> dialog contains the following buttons:<br>
 <ul>
