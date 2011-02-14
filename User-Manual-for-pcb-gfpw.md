@@ -443,10 +443,10 @@ courtyard.<br>
 courtyard.<br>
 <li>The <b>"Clearance with package"</b> entry is used for entering the 
 clearance between the package outline and the package itself.<br>
-<br> 
-
 </ul>
+
 <hr>
+
 <h2>The "Heel & Toe goals" tab.</h2>
 <p>
 <img src="http://www.xs4all.nl/~ljh4timm/pcb-fpw/images/heel_and_toe_goals_tab.png">
@@ -479,7 +479,6 @@ distance between the left and right columns of pads.<br>
 <li>The <b>"Inner-Inner (G2)"</b> check button is used for activating the 
 "inner-inner" distance entry. This is also known as the "Heel to Heel" 
 distance.<br>
-
 <br> 
 <li>The <b>"Center-Center (C2)"</b> check button is used for activating the 
 "center-center" distance entry.<br>
@@ -489,25 +488,34 @@ distance.<br>
 distance.<br>
 <br> 
 </ul>
-<hr>
 
+
+<hr>
 
 <h2>The buttons.</h2>
 <p>
 The eight buttons in the lower part will have the following functions:<br>
 <ul>
 <li><b>"Refresh"</b>: to refresh all entries,<br>
+<br> 
 <li><b>"Dimensions"</b>: to view a dimensions legenda in a popup dialog,<br>
+<br> 
 <li><b>"Preview"</b>: to view the footprint in a popup preview dialog 
 (when and if implemented).<br>
+<br> 
 <li><b>"Clear"</b>: to empty all entry fields and reset all check boxes to the 
 default setting,<br>
-
+<br> 
 <li><b>"Close"</b>: to exit the application,<br>
+<br> 
 <li><b>"Open"</b>: to choose and read an existing footprintwizard file,<br>
+<br> 
 <li><b>"Footprint"</b>: to write the current values in the entries to a
 footprint file,<br>
+<br> 
 <li><b>"Save"</b>: to write the current values in the entries to a 
 footprintwizard file.<br>
 </ul>
+
+
 <hr>
