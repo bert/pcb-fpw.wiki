@@ -461,7 +461,8 @@ The first group of entries <b>"Top to Bottom"</b> is used for entering the
 distance between the top and bottom rows of pads.<br>
 <ul>
 <li>The <b>"Inner-Inner (G1)"</b> check button is used for activating the 
-"inner-inner" distance entry. This is also known as the "Heel to Heel" 
+"inner-inner" distance entry.<br> 
+This is also known as the "Heel to Heel" 
 distance.<br>
 <br> 
 <li>The <b>"Center-Center (C1)"</b> check button is used for activating the 
@@ -469,26 +470,28 @@ distance.<br>
 
 <br> 
 <li>The <b>"Outer-Outer (Z1)"</b> check button is used for activating the 
-"outer-outer" distance entry. This is also known as the "Toe to Toe" 
+"outer-outer" distance entry.<br> 
+This is also known as the "Toe to Toe" 
 distance.<br>
-<br> 
 </ul>
+<p> 
 The second group of entries <b>"Left to Right"</b> is used for entering the 
 distance between the left and right columns of pads.<br>
 <ul>
 <li>The <b>"Inner-Inner (G2)"</b> check button is used for activating the 
-"inner-inner" distance entry. This is also known as the "Heel to Heel" 
+"inner-inner" distance entry.<br> 
+This is also known as the "Heel to Heel" 
 distance.<br>
 <br> 
 <li>The <b>"Center-Center (C2)"</b> check button is used for activating the 
 "center-center" distance entry.<br>
 <br> 
 <li>The <b>"Outer-Outer (Z2)"</b> check button is used for activating the 
-"outer-outer" distance entry. This is also known as the "Toe to Toe" 
+"outer-outer" distance entry.<br> 
+This is also known as the "Toe to Toe" 
 distance.<br>
-<br> 
 </ul>
-
+<br> 
 
 <hr>
 
@@ -516,6 +519,5 @@ footprint file,<br>
 <li><b>"Save"</b>: to write the current values in the entries to a 
 footprintwizard file.<br>
 </ul>
-
-
+<br>
 <hr>
