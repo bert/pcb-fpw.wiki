@@ -1,4 +1,4 @@
-<h1>Lesstif User Interface (LUI)</h1>
+## Lesstif User Interface (LUI)
 
 <h3>Why ?</h3>
 <p>
