@@ -6,6 +6,7 @@ Idea mentioned by Jelle de Jong:
 
 Would it be realistic to develop a open standard for the creation and data storage for footprints that will be accepted by all open EDA tools, like gEDA, pcb, KiCad etcetera ?
 
+***
 
 ### What ?
 
