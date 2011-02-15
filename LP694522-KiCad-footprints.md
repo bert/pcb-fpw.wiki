@@ -10,7 +10,7 @@ Would it be realistic to develop a open standard for the creation and data stora
 
 ### What ?
 
-#### The Kicad "Module" file format described.
+The Kicad "Module" file format described.
 
 Modules are the "footprints" used by Kicad for laying out a printed circuit board.
 
@@ -30,15 +30,15 @@ $EndMODULE  [module name]
 
 The Module description has five sections:
 
-1.1. Module header (fixed size).
+- Module header (fixed size).
 
-1.2. Field description (variable size).
+- Field description (variable size).
 
-1.3. Drawing track entities description (variable size).
+- Drawing track entities description (variable size).
 
-1.4. Pad description (variable size).
+- Pad description (variable size).
 
-1.5. 3D shape information (variable size).
+- 3D shape information (variable size).
 
 Note:
 
@@ -86,9 +86,7 @@ The "mirror axis is the X axis.
 </table>
 
 
-***
-
-##### Field Description.
+1.2 Field Description.
 
 There are 2 to 12 fields
 
@@ -132,15 +130,13 @@ T1 0 3000 1201 825 2700 120 N V 21 "CONN_6"
 
 T1 for a value.
 
-***
-
-##### Drawing track entities.
+1.3 Drawing track entities.
 
 Defines how to draw module shape.
 
 Drawing track entities are segment, circle, arc.
 
-###### DS is a Draw Segment:
+1.3.1 DS is a Draw Segment:
 
 Format:
 
@@ -159,7 +155,7 @@ DS Xstart Ystart Xend Yend Width Layer
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
 
-###### DC is a Draw Circle:
+1.3.2 DC is a Draw Circle:
 
 Format:
 
@@ -178,7 +174,7 @@ DC Xcentre Ycentre Xpoint Ypoint Width Layer
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
 
-###### DA is a Draw Arc:
+1.3.3 DA is a Draw Arc:
 
 Format:
 <pre>
@@ -209,9 +205,7 @@ Another Draw Segment example:
 DS 6000 1500 6000 -1500 120 21
 </pre>
 
-***
-
-##### Pad Descriptions.
+1.4 Pad Descriptions.
 
 All the pads of this footprint are listed in this section
 
@@ -274,9 +268,7 @@ Po -1000 0
 $EndPAD
 </pre>
 
-***
-
-##### 3D shape informations.
+1.5 3D shape informations.
 
 The real shape description is a vrml file, build by Wings3d.
 
@@ -285,7 +277,7 @@ This shape can be scaled, moved and rotated.
 This is because a single 3D shape can be used for many footprints (for instance, we use the shape resistor.wrl for several resistor 
 footprints, by tuning the X, Y, Z scale of the 3D shape according to the different size of resistor footprints).
 
-Some smd footprints are using this feature.
+Some SMD footprints are using this feature.
 
 For the same reasons, the 3D shape can be moved (by the move factor) and/or rotated.
 
