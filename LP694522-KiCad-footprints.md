@@ -1,12 +1,19 @@
-## The Kicad "Module" file format described.
+## KiCad footprints.
+
+### Why ?
+
+
+### What ?
+
+#### The Kicad "Module" file format described.
 
 Modules are the "footprints" used by Kicad for laying out a printed circuit board.
 
 Pins and pads of the footprint are connected with traces to create the electrical connectivity of the parts.
 
-<hr>
+***
 
-### General structure.
+##### General structure.
 
 A Kicad module description starts and ends with:
 
@@ -36,9 +43,9 @@ Its means the coordinates of segments, pads, texts ... are given for a module in
 
 If a module is rotated or mirrored whilst laying out a printed circuit board with Kicad, real coordinates must be computed according to the real position and rotation.
 
-<hr>
+***
 
-### Module header.
+##### Module header.
 
 Format:
 
@@ -76,9 +83,9 @@ The "mirror axis is the X axis.
 </table>
 
 
-<hr>
+***
 
-### Field Description.
+##### Field Description.
 
 There are 2 to 12 fields
 
@@ -122,15 +129,15 @@ T1 0 3000 1201 825 2700 120 N V 21 "CONN_6"
 
 T1 for a value.
 
-<hr>
+***
 
-### Drawing track entities.
+##### Drawing track entities.
 
 Defines how to draw module shape.
 
 Drawing track entities are segment, circle, arc.
 
-#### DS is a Draw Segment:
+###### DS is a Draw Segment:
 
 Format:
 
@@ -149,7 +156,7 @@ DS Xstart Ystart Xend Yend Width Layer
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
 
-#### DC is a Draw Circle:
+###### DC is a Draw Circle:
 
 Format:
 
@@ -168,7 +175,7 @@ DC Xcentre Ycentre Xpoint Ypoint Width Layer
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
 
-#### DA is a Draw Arc:
+###### DA is a Draw Arc:
 
 Format:
 <pre>
@@ -199,9 +206,9 @@ Another Draw Segment example:
 DS 6000 1500 6000 -1500 120 21
 </pre>
 
-<hr>
+***
 
-### Pad Descriptions.
+##### Pad Descriptions.
 
 All the pads of this footprint are listed in this section
 
@@ -264,9 +271,9 @@ Po -1000 0
 $EndPAD
 </pre>
 
-<hr>
+***
 
-### 3D shape informations.
+##### 3D shape informations.
 
 The real shape description is a vrml file, build by Wings3d.
 
@@ -304,4 +311,4 @@ Note:
 
 A footprint may have several 3D shapes (for instance an integrated circuit and his socket).
 
-<hr>
+***
