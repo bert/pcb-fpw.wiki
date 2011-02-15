@@ -312,3 +312,17 @@ Note:
 A footprint may have several 3D shapes (for instance an integrated circuit and his socket).
 
 ***
+
+### How ?
+
+
+### Where ?
+
+
+### By Who ?
+
+
+### When ?
+
+
+***
