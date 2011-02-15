@@ -18,7 +18,7 @@ Pins and pads of the footprint are connected with traces to create the electrica
 
 ***
 
-##### General structure.
+1. General structure.
 
 A Kicad module description starts and ends with:
 
@@ -30,15 +30,15 @@ $EndMODULE  [module name]
 
 The Module description has five sections:
 
-1. Module header (fixed size).
+1.1. Module header (fixed size).
 
-2. Field description (variable size).
+1.2. Field description (variable size).
 
-3. Drawing track entities description (variable size).
+1.3. Drawing track entities description (variable size).
 
-4. Pad description (variable size).
+1.4. Pad description (variable size).
 
-5. 3D shape information (variable size).
+1.5. 3D shape information (variable size).
 
 Note:
 
@@ -48,9 +48,7 @@ Its means the coordinates of segments, pads, texts ... are given for a module in
 
 If a module is rotated or mirrored whilst laying out a printed circuit board with Kicad, real coordinates must be computed according to the real position and rotation.
 
-***
-
-##### Module header.
+1.1. Module header.
 
 Format:
 
@@ -320,14 +318,16 @@ A footprint may have several 3D shapes (for instance an integrated circuit and h
 
 ### How ?
 
+***
 
 ### Where ?
 
+***
 
 ### By Who ?
 
+***
 
 ### When ?
-
 
 ***
