@@ -16,7 +16,6 @@ Modules are the "footprints" used by Kicad for laying out a printed circuit boar
 
 Pins and pads of the footprint are connected with traces to create the electrical connectivity of the parts.
 
-***
 
 1. General structure.
 
@@ -47,6 +46,7 @@ All coordinates are relative to the module position (insertion point).
 Its means the coordinates of segments, pads, texts ... are given for a module in position 0, 0 and with a rotation of 0 degrees.
 
 If a module is rotated or mirrored whilst laying out a printed circuit board with Kicad, real coordinates must be computed according to the real position and rotation.
+
 
 1.1. Module header.
 
@@ -130,11 +130,13 @@ T1 0 3000 1201 825 2700 120 N V 21 "CONN_6"
 
 T1 for a value.
 
+
 1.3 Drawing track entities.
 
 Defines how to draw module shape.
 
 Drawing track entities are segment, circle, arc.
+
 
 1.3.1 DS is a Draw Segment:
 
@@ -155,6 +157,7 @@ DS Xstart Ystart Xend Yend Width Layer
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
 
+
 1.3.2 DC is a Draw Circle:
 
 Format:
@@ -173,6 +176,7 @@ DC Xcentre Ycentre Xpoint Ypoint Width Layer
 <tr><td>Width</td><td>tenths of mils (.0001 inches)</td><td>Width of the (trace) circle</td></tr>
 <tr><td>Layer</td><td>enumeration</td><td>Layer</td></tr>
 </table>
+
 
 1.3.3 DA is a Draw Arc:
 
@@ -204,6 +208,7 @@ Another Draw Segment example:
 <pre>
 DS 6000 1500 6000 -1500 120 21
 </pre>
+
 
 1.4 Pad Descriptions.
 
@@ -267,6 +272,7 @@ Ne 10 "TD0_1"
 Po -1000 0
 $EndPAD
 </pre>
+
 
 1.5 3D shape informations.
 
