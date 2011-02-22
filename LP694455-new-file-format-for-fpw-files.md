@@ -2,7 +2,7 @@
 
 ### What ?
 
-<h3>A new fpw file format for a better human readable format.</h3>
+A new fpw file format for a better human readable format.
 
 Readability for humans can be improved by using key-value pairs.
 
@@ -86,3 +86,17 @@ c2=0.000000
 g2=0.000000
 z2=0.000000
 </pre>
+
+### How ?
+
+
+### Where ?
+
+
+### Who ?
+
+
+### When ?
+
+
+***
