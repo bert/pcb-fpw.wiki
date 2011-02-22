@@ -1,8 +1,8 @@
 ### Why ?
 
-### What ?
+A better human readable format.
 
-A new fpw file format for a better human readable format.
+### What ?
 
 Readability for humans can be improved by using key-value pairs.
 
