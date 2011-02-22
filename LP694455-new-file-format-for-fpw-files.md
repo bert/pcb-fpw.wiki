@@ -1,3 +1,7 @@
+### Why ?
+
+### What ?
+
 <h3>A new fpw file format for a better human readable format.</h3>
 
 Readability for humans can be improved by using key-value pairs.
