@@ -3,9 +3,11 @@
 
 ### Why ?
 
+Sometimes one needs an element to replace an existing element.  
 
 ### What ?
 
+To create an element in pcb-fpw and be able to insert this element into pcb instantaneously.
 
 ### How ?
 
