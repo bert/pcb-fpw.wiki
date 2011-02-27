@@ -3,7 +3,7 @@
 
 ### Why ?
 
-Sometimes one needs an element to replace an existing element.  
+Sometimes one needs an element to replace a new or an existing element.  
 
 ### What ?
 
