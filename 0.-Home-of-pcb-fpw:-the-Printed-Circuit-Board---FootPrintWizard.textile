@@ -10,20 +10,12 @@ For now this is a project with an "under construction" status.
 
 Here are some "facts":http://bert.github.com/pcb-fpw/ about pcb-fpw.
 
-There is additional information at the 
-"pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html
-where a web version of the 
-"User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html
-lives.
+There is additional information at the "pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html
+where a web version of the "User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html lives.
 
-All bug reports and the roadmap (milestones) can be found at the
-"Launchpad":https://launchpad.net/pcb-fpw
-containing links to code, RPM packages, translations,
-Questions & Answers and Blueprints for future features.
+All bug reports and the roadmap (milestones) can be found at the "Launchpad":https://launchpad.net/pcb-fpw containing links to code, RPM packages, translations, Questions & Answers and Blueprints for future features.
 
-Project analysis and statistics, lines of code count,
-user base and other stuff can be found at 
-"Ohloh":http://www.ohloh.net/p/pcb-fpw
+Project analysis and statistics, lines of code count, user base and other stuff can be found at "Ohloh":http://www.ohloh.net/p/pcb-fpw .
 
 <hr>
 Last update: April 16th, 2011.
