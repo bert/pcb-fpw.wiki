@@ -10,15 +10,21 @@ For now this is a project with an "under construction" status.
 
 Here are some "facts":http://bert.github.com/pcb-fpw/ about pcb-fpw.
 
-There is additional information at the "pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html where a web version of the 
-"User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html lives.
+There is additional information at the 
+"pcb-fpw homepage":http://www.xs4all.nl/~ljh4timm/pcb-fpw/pcb-fpw.html
+where a web version of the 
+"User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/user-manual.html
+lives.
 
-All Issues and the roadmap (milestones) can be found at the "Lighthouse":http://pcb-gfpw.lighthouseapp.com/projects/20664-pcb-fpw/tickets?q=all pages.
+All bug reports and the roadmap (milestones) can be found at the
+"Launchpad":https://launchpad.net/pcb-fpw
+containing links to code, RPM packages, translations,
+Questions & Answers and Blueprints for future features.
 
-I recently created a page on "Launchpad":https://launchpad.net/pcb-fpw containing both code, translations and a copy of the Lighthouse tickets (WIP).
-
-Project analysis and statistics, lines of code count, user base and other stuff can be found at "Ohloh":http://www.ohloh.net/p/pcb-fpw
+Project analysis and statistics, lines of code count,
+user base and other stuff can be found at 
+"Ohloh":http://www.ohloh.net/p/pcb-fpw
 
 <hr>
-Last update: December 22nd, 2010.
+Last update: April 16th, 2011.
 <hr>
