@@ -9,8 +9,8 @@ Readability for humans can be improved by using key-value pairs.
 For instance:
 
 <pre>
-footprint_type=DIP
-pad_shape=circular
+footprint_type="DIP"
+pad_shape="circular"
 </pre>
 
 give an instant recognition of the context of the value.
@@ -24,22 +24,22 @@ Thus pcb-fpw only reads the data that is in the file, and the rest of the needed
 A complete fpw file for a chip capacitor may look like this:
 
 <pre>
-fpw_version=0.0.13
-footprint_filename=CAPC3216X130N.fp
-footprint_name=CAPC3216X130N
-footprint_type=CAPC
-footprint_units=mm
-footprint_refdes=
-footprint_value=
+fpw_version="0.0.13"
+footprint_filename="CAPC3216X130N.fp"
+footprint_name="CAPC3216X130N"
+footprint_type="CAPC"
+footprint_units="mm"
+footprint_refdes=""
+footprint_value=""
 package_body_length=3.400000
 package_body_width=1.800000
 package_body_height=1.300000
 package_is_radial=0
-footprint_author=
-footprint_dist_license=GPL
-footprint_use_license=unlimited
-footprint_status=
-license_in_footprint=
+footprint_author=""
+footprint_dist_license="GPL"
+footprint_use_license="unlimited"
+footprint_status="experimental"
+license_in_footprint=1
 attributes_in_footprint=0
 number_of_pins=2
 number_of_columns=0
@@ -48,10 +48,10 @@ pitch_x=3.000000
 pitch_y=0.000000
 count_x=0.000000
 count_y=0.000000
-pad_shape=rectangular
-pin_pad_exceptions_string=
+pad_shape="rectangular"
+pin_pad_exceptions_string=""
 number_of_exceptions=0
-pin_1_position=Upper left
+pin_1_position="Upper left"
 pad_diameter=0.000000
 pin_drill_diameter=0.000000
 pin1_square=0
@@ -85,6 +85,8 @@ z1=0.000000
 c2=0.000000
 g2=0.000000
 z2=0.000000
+remark=""
+warning=""
 </pre>
 
 ### How ?
