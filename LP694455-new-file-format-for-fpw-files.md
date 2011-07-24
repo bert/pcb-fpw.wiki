@@ -10,7 +10,7 @@ For instance:
 
 <pre>
 footprint_type=DIP
-pad_shape=circular pad
+pad_shape=circular
 </pre>
 
 give an instant recognition of the context of the value.
