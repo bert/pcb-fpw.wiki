@@ -1,3 +1,13 @@
+Why?
+
+pcb-gfpw definitely needs a preview dialog as to communicate to input
+and output expectations with the user. 
+
+What?
+
+A non-modal GtkDialog window with a Cairo canvas and "OK" and "Close" button.
+
+How?
 
 Draw the footprint preview on a Cairo canvas, and not on a GDK canvas
 as this will be deprecated soonish.
