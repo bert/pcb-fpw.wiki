@@ -1,2 +1,9 @@
+
 Draw the footprint preview on a Cairo canvas, and not on a GDK canvas
 as this will be deprecated soonish.
+
+General drawing routines of primitives with cairo go into preview.c.
+
+Specific drawing routines relating to the actual footprint remain in
+the footprint source file, for instance, drawing a courtyard for a BGA package
+should remain in bga.c.
