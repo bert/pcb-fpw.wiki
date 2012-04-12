@@ -97,8 +97,10 @@ warning=""
 
 ### Who ?
 
+Bert Timmerman.
 
 ### When ?
 
+pcb-fpw version 0.0.13 ?
 
 ***
