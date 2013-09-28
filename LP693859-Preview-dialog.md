@@ -14,6 +14,6 @@ as this will be deprecated soonish.
 
 General drawing routines of primitives with cairo go into preview.c.
 
-Specific drawing routines relating to the actual footprint remain in
+Specifying drawing routines relating to the actual footprint remain in
 the footprint source file, for instance, drawing a rectangular courtyard for a BGA package
-should remain in bga.c and for a circular courtyard in cappr.c.
+should remain in bga.c (preview_draw_courtyard_rectangular) and for a circular courtyard in cappr.c (preview_draw_courtyard_circular).
