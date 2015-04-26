@@ -103,4 +103,6 @@ Bert Timmerman.
 
 pcb-fpw version 0.0.13 ?
 
-***
+<hr>
+Last update: April 26th, 2015.
+<hr>
