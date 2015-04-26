@@ -20,5 +20,6 @@ When and if Inter Process Communication (IPC) with pcb becomes implemented a pcb
 
 ### When ?
 
-
-***
+<hr>
+Last update: April 26th, 2015.
+<hr>
