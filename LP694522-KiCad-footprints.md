@@ -328,4 +328,6 @@ A footprint may have several 3D shapes (for instance an integrated circuit and h
 
 ### When ?
 
-***
+<hr>
+Last update: April 26th, 2015.
+<hr>
