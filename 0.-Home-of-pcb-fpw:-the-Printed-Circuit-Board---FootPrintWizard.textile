@@ -15,8 +15,8 @@ where a web version of the "User Manual":http://www.xs4all.nl/~ljh4timm/pcb-fpw/
 
 All bug reports and the roadmap (milestones) can be found at the "Launchpad":https://launchpad.net/pcb-fpw containing links to code, RPM packages, translations, Questions & Answers and Blueprints for future features.
 
-Project analysis and statistics, lines of code count, user base and other stuff can be found at "Ohloh":http://www.ohloh.net/p/pcb-fpw .
+Project analysis and statistics, lines of code count, user base and other stuff can be found at "OpenHub":http://www.openhub.net/p/pcb-fpw .
 
 <hr>
-Last update: April 16th, 2011.
+Last update: April 26th, 2015.
 <hr>
