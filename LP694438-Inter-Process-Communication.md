@@ -22,9 +22,6 @@ Pcb has DBUS support in some form, this needs to be investigated.
 
 ### When ?
 
-
-***
-
 <hr>
 Last update: April 26th, 2015.
 <hr>
